@@ -1,8 +1,8 @@
 {
   ".gitattributes": "867a56b0f7592b658dd31854d36b450f877339912395678ca02b0521a23277ec",
   ".gitignore": "cce3ac9461b3b6edd58d2c5c7d8d6772cfb8d67617f3080b23caa842549a1817",
-  "CITATION.cff": "91e28aea5a95c8e54917808578a344678ae72a99066967a52f31870c5c3c3687",
-  "README.md": "c117e899da9540cb645ead80f65ccabf80ad674fc5fb597e4cb69421e1cd3272",
+  "CITATION.cff": "2d242f3150ba2734ee03aa0ebcc8f69f4792f8e0292c3e45feea8d2fc4b208c1",
+  "README.md": "1580df7e7c9fb89692efbade41f8231aee5f91f36a7940fc0f6ad18566a6f1cc",
   "README.txt": "8f3a48257322a7dbe6253cfb80a9b4ad55a3af54e5198fd378fda095a5668b8e",
   "RIGHTS.txt": "11dc3b4e7bfea60b26960202785b39e1d70cd7f60dc542bc3603054c7cf636b5",
   "START_HERE.txt": "d868f7ad7757d55525f193af16913c9ac9e51005c9f4abbfe9799718d04e8e13",
@@ -154,11 +154,13 @@
   "docs/PUBLISH.txt": "792d3bff7e0108a675ed2cd8e5323b119fe80cdcd7da4e4f5bd29dd5e7ec2030",
   "docs/REPRODUCE.md": "f7ee540f5c2ec4b36d81fce2385c0e7517003ca14960c506fb42fe15a6b19ee3",
   "docs/REPRODUCE.txt": "1828a8a64b89b6b384095f26c3fec4be80149ce492bc58b0c8f3f93f475a324f",
-  "docs/REPRODUCING_RESULTS.md": "edcd24d0513b9b986288cd51c43df244957a50536f68b26b5995159843a9d1a2",
+  "docs/REPRODUCING_RESULTS.md": "d93881a7350ca1476f1a2ab24baab302cd4253597cb4d4cc77096c6b5c9c8566",
   "docs/WORKFLOWS.md": "412c42a91c9e47793795875b1daa2e513f8b9bd0b0e13ee6ccb46ac35fe9cdd3",
   "docs/WORKFLOWS.txt": "9f5c446324b4c988d6dd1125e686a0ffd289a628f0ad115b869e5bf0913e66a8",
-  "docs/assets/landmark-indices.png": "86c9e2866a5ee91d03e5b9e3d6f3f563ccf4f748b9d34ef0c3681779a8f0c218",
-  "docs/index.html": "86b169a7f9c4e024b6ae05bfab6f488387acc2529650cdd667274da4cd9e25d9",
+  "docs/assets/hand-landmarks.json": "8575be2cf232aee94e2c4f84719807b5991452e6a7593d629b1307d5b7f735d2",
+  "docs/assets/hand-landmarks.png": "3825ee53edd047bffc16ef6c5e4af05c5358b9b38247d41b2a5e27bd85232cc9",
+  "docs/assets/hand-landmarks.svg": "6f98606aa05233eacd657451508a5f1289a0a62022a53f6cf8edf1429b4180a8",
+  "docs/index.html": "1fe77a304658a1bd4ebc0b926cdc82bef4e27ad40a2ab75fd85e658489f3f3d3",
   "docs/site.css": "67b440f9038ac1511649a945f0c91cca8dccf4b145d706530081b5f4b67eaaf9",
   "docs/site.js": "a81a32c19e2e45daf88d07cd31ea21aab0be1d42f386be447668da5d9fea8e0e",
   "examples/__init__.py": "9f54eb4c9b410bf5b389b6f372bf25f45e8ef345e5cb7a89bc1075b4fe095b1c",
@@ -765,6 +767,7 @@
   "requirements-tested.txt": "c7214df61f0932c58f9eb8137b4eeaf7ef6d15a2b0999cabb3fa137bdb9247c1",
   "requirements.txt": "3b91706003c2833f89433133b87a69c81acd99dd4686fb0d9526967c65f0ec48",
   "run.py": "34280eefed371b4886695032266aed720d773cc1c535aa2ce3a9feb1626db092",
+  "scripts/plot_landmarks.py": "b90b4cb947205ca4cb185104d657b50855604d391c90123496ad07e86d9cba47",
   "scripts/replay_saved_certificate.py": "d404454ed26df823381d41c7eee061933cd47ace1aa952ec1d6b71ea75e0d9d0",
   "scripts/reproduce.py": "3411e5dcbf15f2d4c753de44b032e4bb2e9fbdde15a548ae7f67bdbce6ccadaa",
   "scripts/reproduce_certification.py": "5f77f51ac491ca10a704234864574857258efdc05479e23b6faa9f93e64d2aa9",
@@ -811,5 +814,5 @@
   "verification/provenance/unit_tests.txt": "1d9f2f4ff81cc54554467d4a04eff6be8f5b8a1e905b77a0852f3c632a53a0bb",
   "verification/provenance/verification.txt": "59b59bea0de3182f7556b2f487e21c622d79ac946c22e17abdf303241d11288f",
   "verification/release_unit_tests.txt": "682943f2a112e879ea51b089a7bf2ee1dae0723a5eead065b77e691db47dce9e",
-  "verification/release_validation.json": "dc30f6f4491a7e6c129e0f70caad4dcf74385febfb8b51f47bc2f540a4911885"
+  "verification/release_validation.json": "b7bd140897d3ed54e2dc5afa223d039125db918858466f5dd3bf8dbf327e9bba"
 }

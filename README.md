@@ -12,10 +12,10 @@ Department of Civil and Environmental Engineering, Western University, London, O
 [Project website](https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/) ·
 [Download the code](https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/releases/latest)
 
-<p align="center"><img src="docs/assets/landmark-indices.png" width="420" alt="Three-dimensional hand landmark diagram with indices 0–20 and coloured finger chains."></p>
+<p align="center"><img src="docs/assets/hand-landmarks.png" width="420" alt="Three-dimensional hand landmark diagram with indices 0–20 and coloured finger chains."></p>
 
-*Landmark numbering and finger chains, illustrated in the manuscript. Input files
-store three coordinates per landmark in millimetres.*
+*Landmark numbering for the [included example pose](examples/representative.json).
+Coordinates are in millimetres. [Plotting script](scripts/plot_landmarks.py).*
 
 ## Choose a starting point
 
@@ -30,8 +30,7 @@ store three coordinates per landmark in millimetres.*
 
 The quick-command timings were measured on Apple Silicon macOS with Python
 3.12.7; [recorded measurements](verification/command_timings.json) include process
-startup. A reader reported roughly **35 minutes on two CPU cores** for the full
-certification rerun. That is an indicative report, not a benchmark measured here.
+startup.
 
 ## Install
 

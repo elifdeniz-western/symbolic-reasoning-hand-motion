@@ -73,10 +73,8 @@ python scripts/reproduce_certification.py --stage subdivision_511_pilot --all --
 python scripts/reproduce_certification.py --stage tightened_127 --all --workers 4 --output-dir results/tightened
 ```
 
-A reader reported roughly 35 minutes on two CPU cores for the full certification
-rerun. This is an indicative external report, not a locally measured benchmark;
-runtime depends on hardware and the selected stages. Each
-command writes exact calculation records and a summary, compares every status
+Runtime depends on hardware and the selected stages. Each command writes exact
+calculation records and a summary, compares every status
 against its saved stage, and exits unsuccessfully on a mismatch. Use a new output
 directory for every run. Set `--workers 1` for sequential execution. These are
 proof-search reruns; the single-case replay additionally checks its coverage tree.

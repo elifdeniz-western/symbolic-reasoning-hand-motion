@@ -1,0 +1,16 @@
+{
+  "input": "examples/representative.json",
+  "input_sha256": "0d6cae227343434dc2f46202c52d0c0547e039010a5bf268de787bb86fdd712d",
+  "generator": "scripts/plot_landmarks.py",
+  "landmarks": 21,
+  "coordinate_units": "mm",
+  "coordinate_transform": "none",
+  "view": {
+    "elevation_deg": 24,
+    "azimuth_deg": -85,
+    "projection": "orthographic"
+  },
+  "label_bounding_boxes_overlap": false,
+  "matplotlib": "3.11.1",
+  "numpy": "2.5.2"
+}

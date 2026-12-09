@@ -51,12 +51,23 @@
       "plain_language_purpose": true,
       "outcome_definitions": true,
       "exact_expected_output_matches_readme": true,
-      "page_links_checked": 36,
+      "page_links_checked": 37,
       "broken_links": 0,
       "desktop_and_500px_layouts_checked": true,
       "rendered_markdown_guides": true
     },
-    "formal_replay_verified": true
+    "formal_replay_verified": true,
+    "landmark_figure": {
+      "input": "examples/representative.json",
+      "provenance": "docs/assets/hand-landmarks.json",
+      "generator": "scripts/plot_landmarks.py",
+      "all_21_labels_checked": true,
+      "label_overlap_check_passed": true,
+      "axis_units": "mm",
+      "mobile_render_checked": true,
+      "caption_identifies_input": true
+    },
+    "full_batch_timing_claim_removed": true
   },
   "hol_light": {
     "source_included": true,
