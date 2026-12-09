@@ -1,4 +1,4 @@
-# Hand-motion verification
+# Symbolic Reasoning for Hand Motion
 
 Landmark-based hand kinematics, bounded-uncertainty reasoning in Z3, nonlinear
 interval/affine certification, and HOL Light proofs for a finger-motion model.
@@ -6,16 +6,16 @@ interval/affine certification, and HOL Light proofs for a finger-motion model.
 **Elif Deniz · Mohamed H. Zaki**  
 Department of Civil and Environmental Engineering, Western University, London, Ontario, Canada
 
-[Project website](https://elifdeniz-western.github.io/hand-motion-verification/) · [Citation](CITATION.cff)
+[Project website](https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/) · [Citation](CITATION.cff)
 
-Release: **v0.1.0**. [Download the code](https://github.com/elifdeniz-western/hand-motion-verification/releases/tag/v0.1.0).
+Release: **v0.1.1**. [Download the code](https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/releases/tag/v0.1.1).
 
 **Start with [one reproducible certificate](docs/REPRODUCE.txt).** It includes
 the exact landmarks, numerical settings, saved result, and replay command.
 
 | Task | Start here |
 | --- | --- |
-| Browse the project website | [Hand-Motion Verification](https://elifdeniz-western.github.io/hand-motion-verification/) |
+| Browse the project website | [Symbolic Reasoning for Hand Motion](https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/) |
 | Reproduce the reported totals | [Full reproduction guide](docs/REPRODUCING_RESULTS.md) |
 | Reproduce a ROM certificate | [Replay guide](docs/REPRODUCE.txt) |
 | Understand or use the dataset | [Dataset guide](data/README.txt) |

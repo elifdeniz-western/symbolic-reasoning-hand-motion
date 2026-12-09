@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this repository and identify the commit or release used."
 type: software
-title: "Hand-Motion Verification"
+title: "Symbolic Reasoning for Hand Motion"
 authors:
   - family-names: Deniz
     given-names: Elif
@@ -9,8 +9,8 @@ authors:
   - family-names: Zaki
     given-names: Mohamed H.
     affiliation: "Department of Civil and Environmental Engineering, Western University"
-repository-code: "https://github.com/elifdeniz-western/hand-motion-verification"
-url: "https://elifdeniz-western.github.io/hand-motion-verification/"
+repository-code: "https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion"
+url: "https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/"
 abstract: "Code and numerical data for hand kinematics, bounded-uncertainty verification, direct nonlinear certification, and formal analysis of a finger-motion model."
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-09"

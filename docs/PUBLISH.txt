@@ -2,9 +2,9 @@ PROJECT WEBSITE MAINTENANCE
 ===========================
 
 Repository:
-    https://github.com/elifdeniz-western/hand-motion-verification
+    https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion
 Project website:
-    https://elifdeniz-western.github.io/hand-motion-verification/
+    https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/
 
 Hosting source
 --------------
