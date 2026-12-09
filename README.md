@@ -8,6 +8,8 @@ Department of Civil and Environmental Engineering, Western University, London, O
 
 [Project website](https://elifdeniz-western.github.io/hand-motion-verification/) · [Citation](CITATION.cff)
 
+Release: **v0.1.0**. [Download the code](https://github.com/elifdeniz-western/hand-motion-verification/releases/tag/v0.1.0).
+
 **Start with [one reproducible certificate](docs/REPRODUCE.txt).** It includes
 the exact landmarks, numerical settings, saved result, and replay command.
 

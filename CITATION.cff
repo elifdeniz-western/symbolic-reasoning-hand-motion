@@ -12,3 +12,5 @@ authors:
 repository-code: "https://github.com/elifdeniz-western/hand-motion-verification"
 url: "https://elifdeniz-western.github.io/hand-motion-verification/"
 abstract: "Code and numerical data for hand kinematics, bounded-uncertainty verification, direct nonlinear certification, and formal analysis of a finger-motion model."
+version: "0.1.0"
+date-released: "2026-12-09"

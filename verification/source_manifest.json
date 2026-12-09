@@ -1,8 +1,8 @@
 {
   ".gitattributes": "867a56b0f7592b658dd31854d36b450f877339912395678ca02b0521a23277ec",
   ".gitignore": "cce3ac9461b3b6edd58d2c5c7d8d6772cfb8d67617f3080b23caa842549a1817",
-  "CITATION.cff": "963fd872bc8eb0c9df319f33ce5a4dee63da6a9f2be1db82ecc994fa45542d4f",
-  "README.md": "dd40a64728113540e6d02b4df6b9441ec4e9fc1771f38433902af57aa923d667",
+  "CITATION.cff": "b679816ade5873804a9f7d0ff793ad9f75dbe106953e3cf8ebba6b14c9ec8c40",
+  "README.md": "76ed63ac5dfd6bfb570391f511cf1cb7675e1ffdfcb571ec748621b813ff49b9",
   "README.txt": "6c6d346ad5640a6237df695322518c88b01cf81a6ffde7f5f41a894b30aa196e",
   "RIGHTS.txt": "8ffa7c5a21ec887a709b7268c9adfe33942be88e2f6062db877e757e7224cbaf",
   "START_HERE.txt": "31bbcbee3f97594a047594d404f2c1ff619f6e8d04d79363d6f2d691c4f61482",
@@ -799,5 +799,5 @@
   "verification/provenance/unit_tests.txt": "1d9f2f4ff81cc54554467d4a04eff6be8f5b8a1e905b77a0852f3c632a53a0bb",
   "verification/provenance/verification.txt": "59b59bea0de3182f7556b2f487e21c622d79ac946c22e17abdf303241d11288f",
   "verification/release_unit_tests.txt": "682943f2a112e879ea51b089a7bf2ee1dae0723a5eead065b77e691db47dce9e",
-  "verification/release_validation.json": "c7012c11173cd1f14b8164d3b1727cec4d34c89ff71c505e2fb19b17c12d7239"
+  "verification/release_validation.json": "6d7d5c95ebaafb9d5abb4f8f797b5cdc3ed037a7b5f9ab188eb2a1210ca018da"
 }

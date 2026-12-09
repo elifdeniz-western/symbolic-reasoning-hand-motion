@@ -43,16 +43,25 @@
     "local_links_and_anchors_checked": true,
     "desktop_rendered": true,
     "narrow_viewport_rendered": true,
-    "published": false,
-    "narrow_viewport_width_px": 500
+    "published": true,
+    "narrow_viewport_width_px": 500,
+    "live_content_matches_local": true,
+    "url": "https://elifdeniz-western.github.io/hand-motion-verification/"
   },
   "hol_light": {
     "source_included": true,
     "source_sha256": "29b5300ed8b0d15882de4e3d698861aed97c689592078241319f572b6e7c946d",
     "matches_final_supplied_file": true,
-    "full_replay": "IN_PROGRESS",
-    "reason": "Fresh session is loading the required mathematical libraries. No completed proof replay is claimed yet.",
-    "theorem_or_tactic_changes": false
+    "full_replay": "NOT_COMPLETED",
+    "reason": "The fresh session was stopped while loading the standard mathematical libraries. No proof completion marker was obtained; a complete replay is not claimed.",
+    "theorem_or_tactic_changes": false,
+    "environment": {
+      "hol_light": "3.0.0",
+      "hol_light_module": "1.0",
+      "ocaml": "5.2.1",
+      "camlp5": "8.03.02",
+      "zarith": "1.14"
+    }
   },
   "not_performed": [
     "Full dataset SMT and high-budget certification reruns",
@@ -80,5 +89,18 @@
     "subdivision_511_pilot": true,
     "tightened_127": true,
     "scope": "One positive case per stage, plus the retained-interval route; not a complete batch rerun."
+  },
+  "public_download": {
+    "commit": "994dc48315a13499914b676e0d385f052d54f86b",
+    "clean_clone_replay_passed": true,
+    "saved_results_audit_passed": true
+  },
+  "historical_certificate_replay": {
+    "passed_cases": [
+      "frame_102287__index_dip__fe",
+      "frame_224608__little_mcp__fe",
+      "frame_128166__little_mcp__fe"
+    ],
+    "exact_nonlinear_records_matched": true
   }
 }
