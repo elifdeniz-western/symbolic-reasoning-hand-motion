@@ -51,10 +51,11 @@
       "plain_language_purpose": true,
       "outcome_definitions": true,
       "exact_expected_output_matches_readme": true,
-      "page_links_checked": 44,
+      "page_links_checked": 36,
       "broken_links": 0,
       "desktop_and_500px_layouts_checked": true,
-      "rendered_markdown_guides": true
+      "rendered_markdown_guides": true,
+      "scope_details_location": "README.md#scope-and-limits"
     },
     "formal_replay_verified": true
   },

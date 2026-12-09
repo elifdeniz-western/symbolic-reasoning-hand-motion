@@ -13,7 +13,7 @@
 <header class="nav-wrap">
   <nav aria-label="Main navigation">
     <a class="brand" href="#">SYMBOLIC REASONING <span>/ HAND MOTION</span></a>
-    <div class="nav-links"><a href="#overview">Overview</a><a href="#reproduce">Quick start</a><a href="#results">Reproducibility</a><a href="#analyses">Analyses</a><a href="#data">Data</a><a href="#scope">Scope and limits</a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion">GitHub ↗</a></div>
+    <div class="nav-links"><a href="#overview">Overview</a><a href="#reproduce">Quick start</a><a href="#results">Reproducibility</a><a href="#analyses">Analyses</a><a href="#data">Data</a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion">GitHub ↗</a></div>
   </nav>
 </header>
 <main id="main">
@@ -59,7 +59,7 @@ cd symbolic-reasoning-hand-motion
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-tested.txt</code></pre></div>
-        <p class="small">Windows activation: <code>.venv\Scripts\activate</code>. See <a href="#scope">scope and limits</a>.</p>
+        <p class="small">Windows activation: <code>.venv\Scripts\activate</code>.</p>
         <h3>2. Regenerate and replay</h3>
         <div class="code-wrap"><button class="copy" data-copy="replay" aria-label="Copy reproduction command">Copy</button><pre><code id="replay">python scripts/reproduce.py</code></pre></div>
         <div class="expected"><span class="status-dot"></span><div><strong>Expected final line, exactly</strong><pre class="expected-line"><code>PASS: certificate regenerated, replayed, and matched the saved exact result.</code></pre></div></div><p class="small">About 1 second after installation in the local timing checks.</p>
@@ -73,7 +73,7 @@ python -m pip install -r requirements-tested.txt</code></pre></div>
         <a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/examples/expected/rom/case_0001.json">Inspect the saved certificate ↗</a>
       </aside>
     </div>
-    <p class="small">Replay recomputes the exact bounds and region coverage using the recorded source version. <a href="#scope">Read the scope and limits ↓</a></p>
+    <p class="small">Replay recomputes the exact bounds and region coverage using the recorded source version.</p>
   </section>
 
   <section id="results" class="section">
@@ -95,8 +95,8 @@ python -m pip install -r requirements-tested.txt</code></pre></div>
   <section id="analyses" class="section">
     <div class="section-heading"><span class="number">04</span><div><p class="eyebrow">ANALYSIS WORKFLOWS</p><h2>Available Analyses</h2></div></div>
     <div class="two-columns">
-      <article class="card"><h3>Whole-hand violation bounds</h3><p>One shared perturbation moves all 21 landmarks. The selected 15 degrees of freedom (DOFs), or individual joint-motion quantities, are evaluated together to bound simultaneous ROM violations.</p><p>The supplied task certifies an upper bound of <strong>three simultaneous ROM violations at 0.5 mm for this pose</strong>. <a href="#scope">Scope of the bound ↓</a></p><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/WORKFLOWS.md">Whole-hand workflow →</a></article>
-      <article class="card"><h3>Activation and co-movement</h3><p>Compare a neutral pose with an intended-finger target. The two landmark configurations can vary independently within their specified bounds.</p><p>Signed activation and endpoint excursion describe changes in joint angles. The <a href="#scope">scope section</a> explains how to interpret these endpoint scores.</p><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/INPUTS.md">Paired inputs and settings →</a></article>
+      <article class="card"><h3>Whole-hand violation bounds</h3><p>One shared perturbation moves all 21 landmarks. The selected 15 degrees of freedom (DOFs), or individual joint-motion quantities, are evaluated together to bound simultaneous ROM violations.</p><p>The supplied task certifies an upper bound of <strong>three simultaneous ROM violations at 0.5 mm for this pose</strong>.</p><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/WORKFLOWS.md">Whole-hand workflow →</a></article>
+      <article class="card"><h3>Activation and co-movement</h3><p>Compare a neutral pose with an intended-finger target. The two landmark configurations can vary independently within their specified bounds.</p><p>Signed activation and endpoint excursion describe changes in joint angles.</p><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/INPUTS.md">Paired inputs and settings →</a></article>
     </div>
     <h3>Try the whole-hand certificate</h3>
     <div class="code-wrap"><button class="copy" data-copy="whole-command" aria-label="Copy whole-hand commands">Copy</button><pre><code id="whole-command">python run.py certify-extensions --input examples/extension_tasks.json --id WHOLE_HAND_UPPER_3 --bits 80 --max-nodes 31 --output-dir results/whole-hand
@@ -112,7 +112,7 @@ python run.py replay --input results/whole-hand/case_0001.json</code></pre></div
   <section id="data" class="section">
     <div class="section-heading"><span class="number">05</span><div><p class="eyebrow">NUMERICAL DATA</p><h2>The landmark dataset</h2></div></div>
     <div class="stats"><div><strong>102</strong><span>hand configurations</span></div><div><strong>21</strong><span>3D landmarks per pose</span></div><div><strong>55 / 47</strong><span>left / right poses</span></div><div><strong>1</strong><span>participant</span></div></div>
-    <p>Each pose is a JSON file with landmark coordinates in millimetres and explicit handedness. Photographs are excluded; the calculations start from numerical landmarks. The <a href="#scope">scope section</a> describes what this single-participant dataset supports.</p>
+    <p>Each pose is a JSON file with landmark coordinates in millimetres and explicit handedness. Photographs are excluded; the calculations start from numerical landmarks.</p>
     <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/tree/main/data/poses">Browse all poses ↗</a><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/data/README.md">Dataset format ↗</a></div>
   </section>
 
@@ -120,7 +120,7 @@ python run.py replay --input results/whole-hand/case_0001.json</code></pre></div
     <div class="section-heading"><span class="number">06</span><div><p class="eyebrow">DYNAMIC MODEL</p><h2>Continuous proofs and discrete consistency</h2></div></div>
     <p>The HOL Light file defines the continuous finger-motion equation and its analytical solution. Its theorem checks address satisfaction of the equation and convergence under the stated assumptions. Separate Python/Z3 checks sample that solution and assess finite-difference consistency.</p>
     <p class="small"><strong>Formal replay completed:</strong> both theorem proofs passed the documented fresh-session check and a native compiled replay, with the supplied proof source unchanged.</p>
-    <p>The two workflows connect the continuous model to its sampled representation. <a href="#scope">Read the scope of this connection ↓</a></p>
+    <p>The two workflows connect the continuous model to its sampled representation.</p>
     <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/formal/README.md">HOL Light source and loading guide ↗</a><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/verification/hol_light_replay.md">Verification record ↗</a></div>
   </section>
 
@@ -138,19 +138,8 @@ python run.py replay --input results/whole-hand/case_0001.json</code></pre></div
     </dl>
   </section>
 
-  <section id="scope" class="section">
-    <div class="section-heading"><span class="number">08</span><div><p class="eyebrow">INTERPRETATION</p><h2>Scope and limits</h2></div></div>
-    <ul class="scope-list">
-      <li><strong>Model and dataset.</strong> Guarantees apply to the stated pose, geometric model, constraints and radius. The one-participant dataset does not establish tracking accuracy, participant-specific physiological ROM limits or population-wide reliability.</li>
-      <li><strong>Replay and proof.</strong> Direct certificate replay shares the Python arithmetic implementation with generation. It checks reproducibility and coverage, not independent correctness of that implementation, and is separate from HOL Light verification. Replaying an unresolved result does not make it certified.</li>
-      <li><strong>Movement coverage.</strong> The whole-hand bound concerns the selected 15 DOFs at 0.5 mm for the supplied pose; it neither establishes that three violations are attainable nor covers all anatomical movements. Activation and co-movement are endpoint angle-change scores, not muscular activity or evidence of temporal coordination.</li>
-      <li><strong>Dynamic interpretation.</strong> Discrete dynamic checks use the same analytical solution as the formalization, not recorded human trajectories. Agreement with measured finger movement remains an experimental validation question.</li>
-      <li><strong>Execution and witnesses.</strong> Z3 may produce different valid witnesses across versions or settings; each needs nonlinear validation. Windows execution and a complete rerun of all dataset certification stages were not tested for the release. The <a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/verification/release_validation.json">validation record</a> states completed checks and the current formal replay status.</li>
-    </ul>
-  </section>
-
   <section id="resources" class="section last">
-    <div class="section-heading"><span class="number">09</span><div><p class="eyebrow">RESOURCES</p><h2>Read, run, inspect</h2></div></div>
+    <div class="section-heading"><span class="number">08</span><div><p class="eyebrow">RESOURCES</p><h2>Read, run, inspect</h2></div></div>
     <div class="resource-list"><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion"><span>Source repository</span><span class="sr-only"> — </span><span>GitHub ↗</span></a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/FILE_GUIDE.md"><span>Code organisation</span><span class="sr-only"> — </span><span>File guide →</span></a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/REPRODUCE.md"><span>Reproduction settings and expected output</span><span class="sr-only"> — </span><span>Replay guide →</span></a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/docs/WORKFLOWS.md"><span>Additional analysis commands</span><span class="sr-only"> — </span><span>Workflows →</span></a><a href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/issues"><span>Questions and reproducibility issues</span><span class="sr-only"> — </span><span>Issue tracker ↗</span></a></div>
   </section>
 </main>
