@@ -1,12 +1,14 @@
-HAND MOTION TOOLKIT
+SYMBOLIC REASONING FOR HAND MOTION
 =====================================
 
-Numerical hand geometry, bounded-uncertainty Z3 queries, nonlinear witness
-validation, and direct interval/affine certification.
+Given 21 tracked hand landmarks, this framework computes finger joint angles
+and assesses whether their range-of-motion classifications can change under
+bounded landmark uncertainty. Read README.md for outcome definitions, examples
+and the scope of the results.
 
 START HERE
 ----------
-Read README.md for the release overview and docs/REPRODUCE.txt for a complete
+Read README.md for the release overview and docs/REPRODUCE.md for a complete
 certificate example. START_HERE.txt gives the recommended code reading order.
 The handmotion/ package is the small Python interface; the numerical algorithms
 remain in separate implementation modules. You do not need to edit proof inputs
@@ -16,7 +18,7 @@ Use Python 3.12. From this directory:
 
     python3.12 -m venv .venv
     source .venv/bin/activate
-    python -m pip install -r requirements.txt
+    python -m pip install -r requirements-tested.txt
     python run.py --help
 
 On Windows, activate with .venv\Scripts\activate instead. The portable parts

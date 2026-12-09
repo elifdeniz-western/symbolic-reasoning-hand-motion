@@ -1,6 +1,6 @@
 # Reproducing the reported results
 
-Start with the [single-certificate replay](REPRODUCE.txt). It takes seconds and
+Start with the [single-certificate replay](REPRODUCE.md). It takes seconds and
 includes landmarks, exact settings and an expected result. The larger workflows
 below distinguish inspecting saved evidence from re-running proof search.
 
@@ -73,7 +73,9 @@ python scripts/reproduce_certification.py --stage subdivision_511_pilot --all --
 python scripts/reproduce_certification.py --stage tightened_127 --all --workers 4 --output-dir results/tightened
 ```
 
-Allow substantial time for these batches; runtime depends on hardware. Each
+A reader reported roughly 35 minutes on two CPU cores for the full certification
+rerun. This is an indicative external report, not a locally measured benchmark;
+runtime depends on hardware and the selected stages. Each
 command writes exact calculation records and a summary, compares every status
 against its saved stage, and exits unsuccessfully on a mismatch. Use a new output
 directory for every run. Set `--workers 1` for sequential execution. These are
@@ -124,8 +126,8 @@ reported as new outputs rather than substituted silently into those records.
 
 ## Other analyses
 
-The [workflow guide](WORKFLOWS.txt) covers nominal angles, sampling, paired scores,
+The [workflow guide](WORKFLOWS.md) covers nominal angles, sampling, paired scores,
 whole-hand bounds, empirical reassessment, sensitivity tests and sampled dynamic
-consistency. The HOL Light proof has a separate [loading guide](../formal/README.txt).
+consistency. The HOL Light proof has a separate [loading guide](../formal/README.md).
 See [release verification](../verification/release_validation.json) for exactly
 which checks were completed for this release.

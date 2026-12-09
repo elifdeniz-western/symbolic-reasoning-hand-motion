@@ -1,0 +1,21 @@
+{
+  "python": "3.12.7",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "note": "Elapsed command time including Python startup; three local runs, not a controlled performance study. Full batch timing is not measured here.",
+  "representative_replay": {
+    "seconds": [
+      1.133,
+      0.94,
+      0.945
+    ],
+    "median_seconds": 0.945
+  },
+  "summary_audit": {
+    "seconds": [
+      0.208,
+      0.098,
+      0.12
+    ],
+    "median_seconds": 0.12
+  }
+}

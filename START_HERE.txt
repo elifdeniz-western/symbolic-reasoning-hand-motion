@@ -13,7 +13,7 @@ degrees; positions, displacement radii and segment-length tolerances are in mm.
 
 First run
 ---------
-Install the dependencies as described in README.txt. Open a terminal in this
+Install the dependencies as described in README.md. Open a terminal in this
 folder, activate that environment, and run:
 
     python -m examples.joint_angles
@@ -21,7 +21,7 @@ folder, activate that environment, and run:
 Open examples/joint_angles.py while reading the output. Its main function loads
 one pose, calculates angles, and prints each result. Change POSE_FILE to another
 compatible pose. Do not change landmark ordering merely to make data fit.
-docs/INPUTS.txt defines the expected ordering and handedness convention.
+docs/INPUTS.md defines the expected ordering and handedness convention.
 
 Next, run:
 
@@ -51,7 +51,7 @@ Read these in order:
   4. examples/joint_certificate.py Settings, certification, saving and replay.
   5. handmotion/joint.py           The single-joint certificate interface.
   6. handmotion/results.py         Output interpretation and verification.
-  7. docs/FILE_GUIDE.txt           Where to find the other calculations.
+  7. docs/FILE_GUIDE.md           Where to find the other calculations.
 
 Using the code in your own Python program
 ----------------------------------------
@@ -77,7 +77,7 @@ What to change for new data
 --------------------------
 Create a new pose JSON with points_mm and handedness. Use the existing pose JSON
 as a structural example, not as a template for anatomical coordinates. Use the
-same coordinate conventions, landmark definitions and units as docs/INPUTS.txt.
+same coordinate conventions, landmark definitions and units as docs/INPUTS.md.
 Change the example's POSE_FILE and settings. The certificate builders prepare
 the exact inputs automatically: do not manually fill in rational coefficients.
 
@@ -101,7 +101,7 @@ even when the requested bound remains unresolved; inspect both fields.
 
 The more extensive Z3 and calibration workflows remain accessible through
 run.py. Their conditional robustness and validated witnesses are different
-evidence types from direct certification; see docs/WORKFLOWS.txt.
+evidence types from direct certification; see docs/WORKFLOWS.md.
 
 The interface is intentionally small. Interval/affine arithmetic, moving-palm
 bounds and subdivision are mathematically advanced and remain separate. Read

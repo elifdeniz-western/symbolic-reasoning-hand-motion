@@ -1,4 +1,3 @@
-Software and dataset licences have not yet been selected by the rights holders.
-This preparation does not grant a new licence for reuse or redistribution.
-Existing copyright notices are retained. Third-party dependencies remain under
-their own licences and are installed separately.
+Software and dataset licences have not yet been selected.
+For permission to reuse or redistribute the code or data, please contact the
+authors through the repository. Third-party dependencies use their own licences.
