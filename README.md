@@ -78,8 +78,7 @@ coverage and source hashes. Use a new output directory to repeat it:
 python scripts/reproduce.py --output-dir results/reproduction-2
 ```
 
-See the [replay guide](docs/REPRODUCE.md) for individual commands and the
-[scope and limits](#scope-and-limits) for interpretation.
+See the [replay guide](docs/REPRODUCE.md) for individual commands.
 
 ## What the four outcomes mean
 
@@ -118,7 +117,7 @@ Expected: `status` is `CERTIFIED`, `certified_whole_hand_upper` is `3`, and repl
 reports `exact_replay_passed: true`. One shared perturbation of all 21 landmarks
 is evaluated on 15 selected **degrees of freedom (DOFs)**, meaning individual
 joint-motion quantities. The bound is three simultaneous ROM violations at
-**0.5 mm for this pose**. See [scope and limits](#scope-and-limits).
+**0.5 mm for this pose**.
 
 ## More examples
 
@@ -155,28 +154,6 @@ Saved: results/joint-example/joint.json
 | Enclosure | A computed interval guaranteed to contain all values of a quantity over the region being checked. |
 | Node budget | The maximum number of subdivision-tree nodes processed by a certification search; it is not a sampling count. |
 | Z3 / HOL Light | A constraint solver / a theorem prover, used for different parts of the framework. |
-
-## Scope and limits
-
-- Results apply to the specified geometric model, pose, constraints and radius.
-  The dataset is from one participant; these results do not establish tracking
-  accuracy, participant-specific physiological limits or population-wide reliability.
-- Direct certificate replay shares the Python numerical implementation with
-  certificate generation. It checks reproducibility and coverage, not independent
-  correctness of that implementation, and is separate from HOL Light verification.
-  A successful replay of an unresolved result does not turn it into a certificate.
-- The whole-hand bound covers the selected 15 DOFs at 0.5 mm for the supplied pose;
-  it neither establishes that three violations are attainable nor covers every
-  anatomical movement. Activation and co-movement are endpoint angle-change scores,
-  not muscle activity or evidence of temporal coordination.
-- Dynamic consistency checks use the same analytical solution as the formalization,
-  rather than recorded human trajectories. Physical agreement with measured motion
-  remains an experimental validation question.
-- Z3 may return different valid witnesses across versions or settings. Use the
-  pinned dependencies and validate every new witness nonlinearly. Windows execution
-  and a complete rerun of all dataset certification stages were not tested for the
-  release; consult the [validation record](verification/release_validation.json)
-  for the current HOL Light replay status and completed checks.
 
 ## Repository layout
 

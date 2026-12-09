@@ -35,7 +35,6 @@ Pose + settings
 ```
 
 Replay recomputes the task and compares its result, coverage and source hashes.
-See [scope and limits](../README.md#scope-and-limits) for its interpretation.
 
 ## Mathematical implementation
 

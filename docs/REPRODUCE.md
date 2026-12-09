@@ -91,6 +91,5 @@ Replay requires matching source hashes. If the source changes, use the matching
 version or generate a new record; do not edit hashes to bypass the check.
 
 The certificate includes palm-frame changes and covers the full admissible region
-under the implemented geometric model. See [scope and limits](../README.md#scope-and-limits)
-for the distinction between numerical replay, HOL Light verification and physical
-validation. For aggregate results, use the [full results guide](REPRODUCING_RESULTS.md).
+under the implemented geometric model. For aggregate results, use the
+[full results guide](REPRODUCING_RESULTS.md).

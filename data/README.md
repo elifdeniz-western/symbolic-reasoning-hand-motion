@@ -29,6 +29,5 @@ Run all nominal poses:
 python run.py dataset --no-plots --output-dir results/nominal
 ```
 
-Read the [input guide](../docs/INPUTS.md) for exact-input certification formats,
-the [scope and limits](../README.md#scope-and-limits) for interpretation, and
+Read the [input guide](../docs/INPUTS.md) for exact-input certification formats and
 [RIGHTS.txt](../RIGHTS.txt) for the current reuse status.

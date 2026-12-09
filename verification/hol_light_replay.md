@@ -76,5 +76,4 @@ Proof-source SHA-256:
 ```
 
 These checks concern the dynamic-model proofs. Python interval/affine
-certificates and sampled Z3 consistency checks are separate workflows; see
-[scope and limits](../README.md#scope-and-limits).
+certificates and sampled Z3 consistency checks are separate workflows.
