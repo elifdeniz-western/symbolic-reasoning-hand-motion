@@ -1,0 +1,89 @@
+FILE GUIDE
+==========
+
+Common operations
+-----------------
+Load a new pose:                handmotion/poses.py
+Calculate nominal angles:      handmotion/angles.py
+Certify one joint:             handmotion/joint.py
+Bound simultaneous violations: handmotion/whole_hand.py
+Check activation/co-movement:  handmotion/paired.py
+Save, replay, display results: handmotion/results.py
+See a complete small run:      examples/*.py
+Find command-line workflows:   run.py and docs/WORKFLOWS.txt
+
+The small handmotion functions have one job each. They call the numerical
+implementation, rather than maintaining a second version of the mathematics.
+
+Certificate data flow
+---------------------
+Pose + settings
+  -> input_builders.py (construct exact-valued task)
+  -> records.py (request calculation and assemble provenance)
+  -> runners.py / input_validation.py (check inputs and run numerical engine)
+  -> refined.py OR extensions.py/focused.py (compute bounds/subdivide)
+  -> rom_checker.py OR extension_checker.py (check tree coverage/acceptance)
+  -> results.py / json_files.py (display and save the complete record)
+
+Replay uses records.py to recompute the saved task, compare the result and
+coverage record, and reject different source hashes. It shares the numerical
+kernel; it is not an independent arithmetic implementation.
+
+Core mathematical files
+-----------------------
+hand_kinematics/Angle_calculation.py
+  Landmark convention, joint-angle definitions, ROM settings, observability,
+  numerical Jacobians, empirical remainders, Z3 queries and nonlinear validation.
+  This is a larger module retained to keep existing calculations consistent.
+
+certification/affine.py
+  Numbers with shared uncertainty symbols and rigorous residual bounds.
+certification/interval_engine.py
+  Angle enclosures and validity/branch checks.
+certification/constrained.py
+  Coordinate boxes, geometric contraction and subdivision machinery.
+certification/refined.py
+  Tighter geometric identities and single-joint certification.
+certification/ball_bounds.py
+  Bounds on linear terms using Euclidean per-landmark displacement limits.
+certification/extensions.py
+  Whole-hand and paired score bounds over shared configurations.
+certification/focused.py
+  Alternative subdivision priorities for difficult paired scores.
+validation/remainder/Certified_interval_arithmetic.py
+  Outward-rounded interval arithmetic, including transcendental functions.
+validation/remainder/Certified_remainder_pilot.py
+  Exact basis construction, moving-palm bounds and error-bound certification.
+
+Analysis folders
+----------------
+analyses/representative_pose/     Full single-pose uncertainty workflow.
+analyses/dataset_102/             Nominal/batch dataset analysis.
+analyses/neutral_to_target/       Paired movement scores and dynamic checks.
+analyses/sampling_comparison/    Constrained nonlinear random sampling.
+analyses/dynamics/               Sampled dynamic-model consistency sensitivity.
+analyses/extension_reassessment/ Reassessment of empirical extension allowances.
+validation/remainder/           Empirical calibration and bound diagnostics.
+validation/observability/       Sensitivity to geometric observability settings.
+validation/rom_limits/          Alternative ROM settings.
+validation/activation_cancellation/ Signed versus absolute movement contributions.
+validation/limit_sensitivity.py Reclassification of saved nominal/witness pairs.
+
+Inputs, outputs and tests
+-------------------------
+examples/*.json         Small numerical poses and ready-made proof inputs.
+examples/paired/        Neutral pose (N) and intended-finger targets T/I/M/R/L.
+data/poses/            The 102 numerical input poses.
+data/reference/        Frozen tasks and saved angle pairs; not run results.
+results/               Created by commands, never included as source code.
+tests/Test_*.py         Unit, regression, invalid-input and replay tests.
+verification/          Release verification and historical provenance records.
+reproducibility/       Frozen per-instance outcomes and 560 positive records.
+
+verification/provenance/readability_transform.json records the subsequent AST-preserving
+statement expansion. These are transformation records, not current certificate
+hashes. New certificates compute their own current source hashes.
+
+The original command names and API import path remain available. New scripts
+should start with handmotion; use certification/api.py only when working with
+the lower-level prepared tasks or maintaining older callers.

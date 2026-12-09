@@ -1,0 +1,12 @@
+{
+  "attempted": 1,
+  "certified": 1,
+  "cases": [
+    {
+      "case_id": "WHOLE_HAND_UPPER_3",
+      "file": "case_0001.json",
+      "status": "CERTIFIED",
+      "nodes": 15
+    }
+  ]
+}

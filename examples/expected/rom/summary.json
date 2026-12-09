@@ -1,0 +1,12 @@
+{
+  "attempted": 1,
+  "certified": 1,
+  "cases": [
+    {
+      "case_id": "frame_242499__index_mcp__fe",
+      "file": "case_0001.json",
+      "status": "CERTIFIED",
+      "nodes": 1
+    }
+  ]
+}

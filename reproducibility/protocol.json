@@ -1,0 +1,41 @@
+{
+  "bits": 80,
+  "baseline_max_nodes": 31,
+  "refinement_max_nodes": 127,
+  "pilot_max_nodes": 511,
+  "pilot_case_ids": [
+    "frame_102287__index_pip__fe",
+    "frame_102287__little_mcp__fe",
+    "frame_102287__middle_dip__fe",
+    "frame_128166__little_mcp__fe",
+    "frame_128166__ring_mcp__fe",
+    "frame_129671__little_pip__fe",
+    "frame_129671__middle_pip__fe",
+    "frame_129671__ring_dip__fe",
+    "frame_129671__ring_pip__fe",
+    "frame_131150__middle_pip__fe",
+    "frame_133521__index_mcp__fe",
+    "frame_136240__little_mcp__fe",
+    "frame_136910 2.26.17\u202fPM__little_dip__fe",
+    "frame_166367__index_dip__fe",
+    "frame_174355__thumb_mcp__aa",
+    "frame_179425__thumb_mcp__fe",
+    "frame_183924__middle_mcp__fe",
+    "frame_244488__middle_mcp__fe"
+  ],
+  "pilot_selection": "first sorted ID in each radius/final-failure stratum; then first in each uncovered DOF",
+  "interval_fallback_timeout_ms": 3000,
+  "interval_fallback_bits": 96,
+  "radius_policy": "Original selected radii unchanged",
+  "expected": {
+    "baseline_constrained": 493,
+    "retained_interval": 4,
+    "baseline_total": 497,
+    "subdivision_127": 16,
+    "pilot_511": 4,
+    "tightened_127": 62,
+    "unique_additional": 63,
+    "final_certified": 560,
+    "remaining_conditional": 177
+  }
+}

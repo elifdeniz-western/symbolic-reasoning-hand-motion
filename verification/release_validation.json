@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-09",
+  "status": "VALIDATED_CODE_RELEASE",
+  "python": "3.12.7",
+  "tested_dependencies": {
+    "numpy": "2.5.2",
+    "matplotlib": "3.11.1",
+    "z3-solver": "5.1.0.0"
+  },
+  "unit_tests": {
+    "passed": 107,
+    "seconds": 176.096
+  },
+  "rom_example": {
+    "regenerated": true,
+    "exact_replay_passed": true,
+    "matches_saved_result": true,
+    "status": "CERTIFIED",
+    "nodes_visited": 1,
+    "radius_mm": 1,
+    "bits": 80
+  },
+  "whole_hand_example": {
+    "regenerated": true,
+    "exact_replay_passed": true,
+    "status": "CERTIFIED",
+    "certified_upper": 3,
+    "nodes_visited": 15,
+    "radius_mm": 0.5,
+    "bits": 80
+  },
+  "dataset_nominal_run": {
+    "poses": 102,
+    "left": 55,
+    "right": 47,
+    "pose_angle_instances": 1530,
+    "observable": 1491,
+    "unobservable": 39,
+    "within_rom": 1185,
+    "outside_rom": 306
+  },
+  "website": {
+    "local_links_and_anchors_checked": true,
+    "desktop_rendered": true,
+    "narrow_viewport_rendered": true,
+    "published": false,
+    "narrow_viewport_width_px": 500
+  },
+  "hol_light": {
+    "source_included": true,
+    "source_sha256": "29b5300ed8b0d15882de4e3d698861aed97c689592078241319f572b6e7c946d",
+    "matches_final_supplied_file": true,
+    "full_replay": "IN_PROGRESS",
+    "reason": "Fresh session is loading the required mathematical libraries. No completed proof replay is claimed yet.",
+    "theorem_or_tactic_changes": false
+  },
+  "not_performed": [
+    "Full dataset SMT and high-budget certification reruns",
+    "Windows execution",
+    "Complete HOL Light proof replay"
+  ],
+  "licences": "UNDECIDED_BY_USER",
+  "clean_install": {
+    "passed": true,
+    "environment": "verification/clean_environment.txt",
+    "representative_replay_passed": true
+  },
+  "historical_results_audit": {
+    "instances": 1530,
+    "observable": 1491,
+    "positive_certificate_checksums_verified": 560,
+    "stage_union_verified": true,
+    "table13_table14_counts_match": true,
+    "boundary_distance_summary_exported": true
+  },
+  "certification_stage_smoke_checks": {
+    "baseline_31": true,
+    "retained_interval": true,
+    "subdivision_127": true,
+    "subdivision_511_pilot": true,
+    "tightened_127": true,
+    "scope": "One positive case per stage, plus the retained-interval route; not a complete batch rerun."
+  }
+}

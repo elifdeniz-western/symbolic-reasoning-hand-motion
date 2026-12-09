@@ -1,0 +1,920 @@
+[
+  {
+    "pose": "frame_70463",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "13.189625449402712",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_72186",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "7.769971459361699",
+    "exact_witness_angle_deg": "-2.771589945856732",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_72777",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.383694646927978",
+    "exact_witness_angle_deg": "-2.231367273132861",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_75086",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.728815065477107",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_77150",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.690312819832656",
+    "exact_witness_angle_deg": "-1.254138445195622",
+    "exact_witness_radius_mm": "1.9543529430515874"
+  },
+  {
+    "pose": "frame_81552",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "13.25875375304642",
+    "exact_witness_angle_deg": "-0.6814469114614212",
+    "exact_witness_radius_mm": "1.9833849386620919"
+  },
+  {
+    "pose": "frame_83589",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "23.958520476619356",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_96603",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.700186011302293",
+    "exact_witness_angle_deg": "-0.6666732905699746",
+    "exact_witness_radius_mm": "1.9588871647013864"
+  },
+  {
+    "pose": "frame_102287",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "8.581828984782959",
+    "exact_witness_angle_deg": "-3.1598381916042797",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_128166",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.2498538627555718",
+    "exact_witness_angle_deg": "-0.2596445911393914",
+    "exact_witness_radius_mm": "0.5"
+  },
+  {
+    "pose": "frame_129041",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "21.34194148056025",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_129671",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.444462629834135",
+    "exact_witness_angle_deg": "-11.643992023503358",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_131150",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.797423847732688",
+    "exact_witness_angle_deg": "-10.8328829424957",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_131640",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.360695813570032",
+    "exact_witness_angle_deg": "-6.239543623385316",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_132091",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.840965807642391",
+    "exact_witness_angle_deg": "-2.3567782945984277",
+    "exact_witness_radius_mm": "1.911205661288348"
+  },
+  {
+    "pose": "frame_132599",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "14.960290002338269",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_133521",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "15.624795556709813",
+    "exact_witness_angle_deg": "-0.28780164734922664",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_135561",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.915571726507352",
+    "exact_witness_angle_deg": "-4.128277947443394",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_136240",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.892817687063655",
+    "exact_witness_angle_deg": "-3.693663889749814",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_136910 2.26.17\u202fPM",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.48158458921344",
+    "exact_witness_angle_deg": "-6.384307981659276",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_137762",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.864479802001",
+    "exact_witness_angle_deg": "-2.5635384559797956",
+    "exact_witness_radius_mm": "1.9074880179564615"
+  },
+  {
+    "pose": "frame_139970",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.170943125528197",
+    "exact_witness_angle_deg": "-0.45226385162234806",
+    "exact_witness_radius_mm": "0.5"
+  },
+  {
+    "pose": "frame_141903",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.251213929885552",
+    "exact_witness_angle_deg": "-0.5767498594983635",
+    "exact_witness_radius_mm": "1.4870491948640858"
+  },
+  {
+    "pose": "frame_143502",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "21.344387706464403",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_144580",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.450304261313278",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_146763",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "16.772212504510122",
+    "exact_witness_angle_deg": "-1.24603551019095",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_147152",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "15.796428374355628",
+    "exact_witness_angle_deg": "-0.8662714359311394",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_147328",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.897900884423706",
+    "exact_witness_angle_deg": "-3.88561750940562",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_149252",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.267889743151812",
+    "exact_witness_angle_deg": "-6.117808246986556",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_149992",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.131188238629676",
+    "exact_witness_angle_deg": "-2.1435009164067935",
+    "exact_witness_radius_mm": "1.8016001329854003"
+  },
+  {
+    "pose": "frame_150903",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.5209921433542775",
+    "exact_witness_angle_deg": "-1.5580259514190118",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_152195",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.690641026541698",
+    "exact_witness_angle_deg": "-9.484405355169315",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_153624 2.26.17\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "7.260809594920943",
+    "exact_witness_angle_deg": "-9.279411704565064",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_156023",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.774325425047238",
+    "exact_witness_angle_deg": "-3.1457927816505844",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_157248",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.326230166405026",
+    "exact_witness_angle_deg": "-6.344832342819558",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_157839",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "4.383824382601745",
+    "exact_witness_angle_deg": "-4.056488557095463",
+    "exact_witness_radius_mm": "1.7447421449787583"
+  },
+  {
+    "pose": "frame_158670",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.7751310616028206",
+    "exact_witness_angle_deg": "-2.854780975485113",
+    "exact_witness_radius_mm": "1.658036625293413"
+  },
+  {
+    "pose": "frame_159573",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.9248209730592407",
+    "exact_witness_angle_deg": "-1.106999882471257",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_160031",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.771618227493207",
+    "exact_witness_angle_deg": "-6.854312633863486",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_161019",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.233555877574446",
+    "exact_witness_angle_deg": "-2.930034859311121",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_165027",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.8527636231358713",
+    "exact_witness_angle_deg": "-12.059907933227521",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_166367",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.45574211678408",
+    "exact_witness_angle_deg": "-2.225123979131382",
+    "exact_witness_radius_mm": "1.844009454926056"
+  },
+  {
+    "pose": "frame_168982 2.26.17\u202fPM",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "19.6432939551747",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_169824",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.006401582931943",
+    "exact_witness_angle_deg": "-0.7810185892643631",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_171018",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.6566499531798229",
+    "exact_witness_angle_deg": "-0.6582491476429766",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_171997",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.144497131231276",
+    "exact_witness_angle_deg": "-0.6602615075101994",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_173327",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.167799418967519",
+    "exact_witness_angle_deg": "-1.0213429467199546",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_174355",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "14.411063349513284",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_177910",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.080006035013582",
+    "exact_witness_angle_deg": "-2.935685222319222",
+    "exact_witness_radius_mm": "1.5000000000000002"
+  },
+  {
+    "pose": "frame_179425",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "14.026087082912284",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_182621",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "8.49434639383594",
+    "exact_witness_angle_deg": "-5.723814360632673",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_183924",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.978077249538785",
+    "exact_witness_angle_deg": "-11.742877025055833",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_184636",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.9184805594785814",
+    "exact_witness_angle_deg": "-1.2161819784853378",
+    "exact_witness_radius_mm": "0.5"
+  },
+  {
+    "pose": "frame_186326",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "7.862998794169272",
+    "exact_witness_angle_deg": "-0.07889447899938773",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_189180",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.151763298911902",
+    "exact_witness_angle_deg": "-2.262940533524443",
+    "exact_witness_radius_mm": "1.8832967900112563"
+  },
+  {
+    "pose": "frame_190629 2.26.18\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.4229081104291197",
+    "exact_witness_angle_deg": "-1.479217168769594",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_196440 2.26.18\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.7719722754065401",
+    "exact_witness_angle_deg": "-3.4494827175633986",
+    "exact_witness_radius_mm": "1.9048552063154278"
+  },
+  {
+    "pose": "frame_197760",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.2238014876754164",
+    "exact_witness_angle_deg": "-4.4296636687450075",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_198629",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.651050797267942",
+    "exact_witness_angle_deg": "-2.363700346795639",
+    "exact_witness_radius_mm": "1.749798961849071"
+  },
+  {
+    "pose": "frame_199720",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "4.52926525316002",
+    "exact_witness_angle_deg": "-0.7524374945172951",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_201555",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "4.85263374979877",
+    "exact_witness_angle_deg": "-8.796583344037401",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_204297",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "12.762784606193122",
+    "exact_witness_angle_deg": "-4.74051270289425",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_204909",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "8.49653475588542",
+    "exact_witness_angle_deg": "-6.415204171668506",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_205784 2.26.17\u202fPM",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.154005842576737",
+    "exact_witness_angle_deg": "-10.510657029580386",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_214894",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "14.786991563841582",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_222119",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "4.039649390027336",
+    "exact_witness_angle_deg": "-2.8995036069069613",
+    "exact_witness_radius_mm": "1.1748762231185261"
+  },
+  {
+    "pose": "frame_223410",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.37427432941638",
+    "exact_witness_angle_deg": "-0.18044106793723813",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_224007",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.246177115892209",
+    "exact_witness_angle_deg": "-0.6399763309618152",
+    "exact_witness_radius_mm": "0.5"
+  },
+  {
+    "pose": "frame_224608",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.569916407263747",
+    "exact_witness_angle_deg": "-12.510895511268245",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_226020 2.26.18\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.957244384735588",
+    "exact_witness_angle_deg": "-3.968534117192206",
+    "exact_witness_radius_mm": "1.7818852074671503"
+  },
+  {
+    "pose": "frame_226788 2.26.18\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.312165785342415",
+    "exact_witness_angle_deg": "-1.849356829432537",
+    "exact_witness_radius_mm": "1.5000000000000002"
+  },
+  {
+    "pose": "frame_228206",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.7377807401563246",
+    "exact_witness_angle_deg": "-0.6561064547273077",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_230206",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "-0.9351161968675683",
+    "exact_witness_angle_deg": "1.953719995114625",
+    "exact_witness_radius_mm": "1.4994856259655174"
+  },
+  {
+    "pose": "frame_232720",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.4006451667305555",
+    "exact_witness_angle_deg": "-3.996195905960832",
+    "exact_witness_radius_mm": "1.807652720016039"
+  },
+  {
+    "pose": "frame_234735",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "-0.08769163297762361",
+    "exact_witness_angle_deg": "2.2648577250311916",
+    "exact_witness_radius_mm": "1.7565960487240142"
+  },
+  {
+    "pose": "frame_235829",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "10.327254100369373",
+    "exact_witness_angle_deg": "-3.1633295288718557",
+    "exact_witness_radius_mm": "1.842915043230011"
+  },
+  {
+    "pose": "frame_236101",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.859358885174856",
+    "exact_witness_angle_deg": "-3.4495599583480043",
+    "exact_witness_radius_mm": "1.70581427406359"
+  },
+  {
+    "pose": "frame_236447",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "7.959099006150467",
+    "exact_witness_angle_deg": "-2.8467799295472105",
+    "exact_witness_radius_mm": "1.6660262758970343"
+  },
+  {
+    "pose": "frame_236761",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.13081800460705",
+    "exact_witness_angle_deg": "-3.0285580595889314",
+    "exact_witness_radius_mm": "1.8928231663977564"
+  },
+  {
+    "pose": "frame_237795",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "15.874043241137116",
+    "exact_witness_angle_deg": "-0.6278923196321387",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_238069",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.84925581984902",
+    "exact_witness_angle_deg": "-6.711700646058176",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_238339",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "7.963249736131132",
+    "exact_witness_angle_deg": "-11.3784407046453",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_238621",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.600291403893237",
+    "exact_witness_angle_deg": "-14.065781146190574",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_240628",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "14.005588429311047",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_240891 2.26.18\u202fPM",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "15.98033641523378",
+    "exact_witness_angle_deg": "",
+    "exact_witness_radius_mm": ""
+  },
+  {
+    "pose": "frame_241299",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "13.520333580644547",
+    "exact_witness_angle_deg": "-4.394145772460348",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_241848",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "3.758007137987704",
+    "exact_witness_angle_deg": "-0.8225422716462845",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_242499",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.4958552927323865",
+    "exact_witness_angle_deg": "-1.5401455545139413",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_242743",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.245007126626632",
+    "exact_witness_angle_deg": "-1.5117234822984074",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_244089",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.253150802882914",
+    "exact_witness_angle_deg": "-5.108059206490253",
+    "exact_witness_radius_mm": "1.9169357641853029"
+  },
+  {
+    "pose": "frame_244488",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "5.320050215384811",
+    "exact_witness_angle_deg": "-3.649291850051412",
+    "exact_witness_radius_mm": "1.1997562387103244"
+  },
+  {
+    "pose": "frame_245168",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.333643079019851",
+    "exact_witness_angle_deg": "-3.5725076004204936",
+    "exact_witness_radius_mm": "1.3346210940308945"
+  },
+  {
+    "pose": "frame_245850",
+    "handedness": "left",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "16.46274903721809",
+    "exact_witness_angle_deg": "-5.686771268244769",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_251307",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "2.114855879660894",
+    "exact_witness_angle_deg": "-1.4830188499106498",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_252114",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "9.524617039014487",
+    "exact_witness_angle_deg": "-8.399411527680968",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_254800",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "11.299704861989994",
+    "exact_witness_angle_deg": "-6.752246317861619",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_256056 2.26.17\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "16.359927769656196",
+    "exact_witness_angle_deg": "-2.0602085858575094",
+    "exact_witness_radius_mm": "2.0"
+  },
+  {
+    "pose": "frame_256762 2.26.16\u202fPM",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.453260344195769",
+    "exact_witness_angle_deg": "-0.3394298385232446",
+    "exact_witness_radius_mm": "0.5"
+  },
+  {
+    "pose": "frame_257266",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.9935152317896438",
+    "exact_witness_angle_deg": "-2.3910273355392633",
+    "exact_witness_radius_mm": "1.2586814959737966"
+  },
+  {
+    "pose": "frame_257689",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.7676041504943782",
+    "exact_witness_angle_deg": "-2.0888661731378875",
+    "exact_witness_radius_mm": "1.8892702777536803"
+  },
+  {
+    "pose": "frame_259136",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "6.599872749413777",
+    "exact_witness_angle_deg": "-0.4004219916393197",
+    "exact_witness_radius_mm": "1.0"
+  },
+  {
+    "pose": "frame_262419",
+    "handedness": "right",
+    "joint": "thumb_mcp",
+    "movement": "fe",
+    "nominal_angle_deg": "1.0138621566067343",
+    "exact_witness_angle_deg": "-0.7714213636800196",
+    "exact_witness_radius_mm": "1.0"
+  }
+]

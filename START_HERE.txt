@@ -1,0 +1,108 @@
+START HERE
+==========
+
+What this code does
+------------------
+1. Reads the positions of 21 hand landmarks.
+2. Calculates joint angles and checks configured range-of-motion (ROM) limits.
+3. Can check whether those classifications stay the same when landmarks move
+   within a specified uncertainty region.
+
+A pose is one measured configuration, not a motion sequence. Angles are in
+degrees; positions, displacement radii and segment-length tolerances are in mm.
+
+First run
+---------
+Install the dependencies as described in README.txt. Open a terminal in this
+folder, activate that environment, and run:
+
+    python -m examples.joint_angles
+
+Open examples/joint_angles.py while reading the output. Its main function loads
+one pose, calculates angles, and prints each result. Change POSE_FILE to another
+compatible pose. Do not change landmark ordering merely to make data fit.
+docs/INPUTS.txt defines the expected ordering and handedness convention.
+
+Next, run:
+
+    python -m examples.joint_certificate
+
+This checks index MCP flexion/extension in the included pose with 0.25 mm of
+per-landmark uncertainty. The settings are together at the top of the script.
+The script saves a complete record and replays it. Existing output directories
+are deliberately rejected. To run again, choose a new directory:
+
+    python -m examples.joint_certificate --output-dir results/joint-second-run
+
+Finally, run:
+
+    python -m examples.shared_certificates
+
+This demonstrates a whole-hand upper bound and an index activation check between
+two poses. The paired score uses independent uncertainty in neutral and target
+poses, while all joints within each pose use the same landmark configuration.
+
+How to read the files
+--------------------
+Read these in order:
+  1. examples/joint_angles.py       A minimal complete calculation.
+  2. handmotion/poses.py           Loading and validating one pose.
+  3. handmotion/angles.py          Angle rows and nominal classifications.
+  4. examples/joint_certificate.py Settings, certification, saving and replay.
+  5. handmotion/joint.py           The single-joint certificate interface.
+  6. handmotion/results.py         Output interpretation and verification.
+  7. docs/FILE_GUIDE.txt           Where to find the other calculations.
+
+Using the code in your own Python program
+----------------------------------------
+Run your program from this folder, or make this folder importable in your Python
+environment. This source distribution does not require an editable pip install.
+
+    from handmotion import load_pose, calculate_angles, certify_joint
+
+    pose = load_pose("examples/representative.json")
+    rows = calculate_angles(pose)
+    record = certify_joint(pose, "index_mcp", radius_mm="0.25")
+
+rows is a list of dictionaries. Each dictionary contains joint, movement,
+angle_deg, rom_deg (lower and upper limits) and status. An unavailable angle is
+None with status UNOBSERVABLE; it must not be replaced by zero.
+
+record is a dictionary containing exact inputs, result, coverage_check, source
+hashes and execution settings. Use save_certificate(record, path) to keep all of
+it. Use verify_certificate(path) to check it again with the same source version.
+See handmotion/__init__.py for the complete small public interface.
+
+What to change for new data
+--------------------------
+Create a new pose JSON with points_mm and handedness. Use the existing pose JSON
+as a structural example, not as a template for anatomical coordinates. Use the
+same coordinate conventions, landmark definitions and units as docs/INPUTS.txt.
+Change the example's POSE_FILE and settings. The certificate builders prepare
+the exact inputs automatically: do not manually fill in rational coefficients.
+
+radius_mm is the maximum Euclidean displacement of EACH landmark. It is not a
+rigid movement of the entire hand. edge_tolerance_mm limits changes in modeled
+segment lengths. Use decimal strings such as "0.25" for these parameters.
+max_nodes is the subdivision budget. A larger budget can help resolve difficult
+cases, but does not change the uncertainty radius or guarantee a certificate.
+
+Interpreting the result
+-----------------------
+WITHIN ROM / OUTSIDE ROM: classification of the measured configuration only.
+UNOBSERVABLE: the geometry does not support a required angle calculation.
+CERTIFIED: the requested property was established throughout the stated region.
+UNRESOLVED: the requested property was not established within the chosen budget;
+            this is not a discovered reversal and not a robustness certificate.
+
+An upper bound does not mean that many simultaneous violations can be attained.
+For a whole-hand run, a weaker certified upper bound can sometimes be reported
+even when the requested bound remains unresolved; inspect both fields.
+
+The more extensive Z3 and calibration workflows remain accessible through
+run.py. Their conditional robustness and validated witnesses are different
+evidence types from direct certification; see docs/WORKFLOWS.txt.
+
+The interface is intentionally small. Interval/affine arithmetic, moving-palm
+bounds and subdivision are mathematically advanced and remain separate. Read
+docs/ARCHITECTURE.txt and the tests before changing those implementations.

@@ -1,0 +1,122 @@
+{
+  "python": "3.12.7",
+  "portable_commands_passed": [
+    [
+      "-m",
+      "examples.joint_angles"
+    ],
+    [
+      "-m",
+      "examples.joint_certificate"
+    ],
+    [
+      "-m",
+      "examples.shared_certificates"
+    ],
+    [
+      "run.py",
+      "angles",
+      "--pose",
+      "examples/representative.json"
+    ],
+    [
+      "run.py",
+      "certify-rom",
+      "--input",
+      "examples/rom_case.json",
+      "--max-nodes",
+      "31",
+      "--output-dir",
+      "results/rom"
+    ],
+    [
+      "run.py",
+      "replay",
+      "--input",
+      "results/rom/case_0001.json"
+    ],
+    [
+      "run.py",
+      "certify-extensions",
+      "--input",
+      "examples/extension_tasks.json",
+      "--id",
+      "WHOLE_HAND_UPPER_3",
+      "--max-nodes",
+      "31",
+      "--output-dir",
+      "results/whole"
+    ],
+    [
+      "run.py",
+      "replay",
+      "--input",
+      "results/whole/case_0001.json"
+    ],
+    [
+      "run.py",
+      "make-extension-input",
+      "--kind",
+      "activation",
+      "--neutral",
+      "examples/paired/N.json",
+      "--pose",
+      "examples/paired/I.json",
+      "--finger",
+      "I",
+      "--radius-mm",
+      "0.25",
+      "--output",
+      "results/pair.json"
+    ],
+    [
+      "run.py",
+      "certify-extensions",
+      "--input",
+      "results/pair.json",
+      "--max-nodes",
+      "1",
+      "--output-dir",
+      "results/pair"
+    ],
+    [
+      "run.py",
+      "replay",
+      "--input",
+      "results/pair/case_0001.json"
+    ],
+    [
+      "run.py",
+      "limit-sensitivity",
+      "--input",
+      "data/reference/thumb_extension_pairs.json",
+      "--output",
+      "results/limits.json"
+    ],
+    [
+      "run.py",
+      "dataset",
+      "--no-plots",
+      "--output-dir",
+      "results/nominal"
+    ],
+    [
+      "run.py",
+      "activation-cancellation",
+      "--output-dir",
+      "results/cancellation"
+    ]
+  ],
+  "examples_passed": [
+    "joint_angles",
+    "joint_certificate",
+    "shared_certificates"
+  ],
+  "certificate_replays_passed": 6,
+  "whole_hand_upper_bound": 3,
+  "whole_hand_tree_nodes": 15,
+  "zip_integrity_passed": true,
+  "imports_resolve_to_extracted_folder": true,
+  "full_empirical_reassessment_rerun": false,
+  "full_certification_batch_rerun": false
+}

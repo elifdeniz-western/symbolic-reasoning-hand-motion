@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hand-motion analysis under bounded landmark uncertainty: code, numerical data, direct certificates and HOL Light proofs.">
+  <title>Hand-Motion Verification · Code and Documentation</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav-wrap">
+  <nav aria-label="Main navigation">
+    <a class="brand" href="#">HAND MOTION <span>/ VERIFICATION</span></a>
+    <div class="nav-links"><a href="#overview">Overview</a><a href="#reproduce">Quick start</a><a href="#results">Reproducibility</a><a href="#analyses">Analyses</a><a href="#data">Data</a><a href="#formal">Formal proofs</a><a href="https://github.com/elifdeniz-western/hand-motion-verification">GitHub ↗</a></div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <p class="eyebrow">HAND KINEMATICS · SYMBOLIC REASONING · NONLINEAR CERTIFICATION</p>
+    <h1 id="title">Hand-Motion Verification</h1>
+    <p class="authors">Elif Deniz <span>·</span> Mohamed H. Zaki</p>
+    <p class="affiliation">Department of Civil and Environmental Engineering<br>Western University, London, Ontario, Canada</p>
+    <p class="hero-summary">Tools for calculating hand joint angles, analysing bounded landmark uncertainty, and reproducing nonlinear certificates. Explore the Python workflows, numerical dataset and HOL Light formalization.</p>
+    <div class="buttons"><a class="button primary" href="#reproduce">Reproduce a certificate <span>↓</span></a><a class="button" href="https://github.com/elifdeniz-western/hand-motion-verification">Browse the code ↗</a><a class="button" href="#data">Explore the dataset</a></div>
+  </section>
+
+  <section id="overview" class="section">
+    <div class="section-heading"><span class="number">01</span><div><p class="eyebrow">OVERVIEW</p><h2>How the Framework Works</h2></div></div>
+    <p class="intro">The framework separates the computation of joint angles from the evidence supporting their interpretation. Each pose defines its own geometric verification problem.</p>
+    <div class="pipeline" aria-label="Kinematic verification workflow">
+      <div><span>INPUT</span><strong>21 landmarks</strong><p>Measured coordinates and handedness</p></div>
+      <div><span>GEOMETRY</span><strong>Joint angles</strong><p>Palm frame, observability and configured ROM</p></div>
+      <div><span>UNCERTAINTY</span><strong>Bounded perturbations</strong><p>Landmark displacement and segment constraints</p></div>
+      <div><span>EVIDENCE</span><strong>Verification</strong><p>Validated reversals, conditional exclusions and direct certificates</p></div>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="tag">KINEMATICS + Z3</span><h3>Classification stability</h3><p>Local affine models support candidate search and conditional exclusion. Candidate reversals are checked against the original nonlinear kinematics.</p><a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/hand_kinematics">Angle and uncertainty code ↗</a></article>
+      <article class="card"><span class="tag">INTERVAL + AFFINE ARITHMETIC</span><h3>Direct certification</h3><p>Nonlinear enclosures and constrained subdivision cover the full selected region, including changes in the palm frame, without empirical error allowances.</p><a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/certification">Certification code ↗</a></article>
+      <article class="card"><span class="tag">HOL LIGHT + DISCRETE CHECKS</span><h3>Dynamic model verification</h3><p>Formal proofs address a continuous finger-motion model. Separate finite-difference checks compare its sampled analytical solution with discrete constraints.</p><a href="#formal">Formalization and scope ↓</a></article>
+    </div>
+    <aside class="note"><strong>Two different kinds of verification.</strong> Direct kinematic certificates use a trusted Python interval/affine implementation. HOL Light checks the separate continuous dynamic model. Python certificate replay is not a HOL Light theorem check.</aside>
+  </section>
+
+  <section id="reproduce" class="section">
+    <div class="section-heading"><span class="number">02</span><div><p class="eyebrow">START HERE</p><h2>Reproduce one certificate</h2></div></div>
+    <p class="intro">Use the supplied landmarks to regenerate a nonlinear ROM certificate, replay it, and compare the exact result with the saved record.</p>
+    <div class="replay-grid">
+      <div>
+        <h3>1. Install the tested dependencies</h3>
+        <p>Download or clone the repository, then run these commands from its root using Python 3.12.</p>
+        <div class="code-wrap"><button class="copy" data-copy="install" aria-label="Copy installation commands">Copy</button><pre><code id="install">git clone https://github.com/elifdeniz-western/hand-motion-verification.git
+cd hand-motion-verification
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-tested.txt</code></pre></div>
+        <p class="small">Windows activation: <code>.venv\Scripts\activate</code>. Windows execution has not been tested.</p>
+        <h3>2. Regenerate and replay</h3>
+        <div class="code-wrap"><button class="copy" data-copy="replay" aria-label="Copy reproduction command">Copy</button><pre><code id="replay">python scripts/reproduce.py</code></pre></div>
+        <div class="expected"><span class="status-dot"></span><div><strong>Expected: CERTIFIED</strong><p>Exact replay passes; regenerated inputs, enclosures, coverage and source hashes match the saved record.</p></div></div>
+        <p><a href="REPRODUCE.txt">Full replay instructions →</a></p>
+      </div>
+      <aside class="case-card" aria-label="Representative certificate settings">
+        <p class="eyebrow">REPRESENTATIVE CASE</p><h3>Index MCP flexion–extension</h3>
+        <dl><div><dt>Hand</dt><dd>Right</dd></div><div><dt>Landmark radius</dt><dd>1 mm</dd></div><div><dt>Segment tolerance</dt><dd>1 mm</dd></div><div><dt>Configured ROM</dt><dd>−40° to 90°</dd></div><div><dt>Interval precision</dt><dd>80 bits</dd></div><div><dt>Node budget / visited</dt><dd>31 / 1</dd></div></dl>
+        <div class="enclosure"><span>NONLINEAR ANGLE ENCLOSURE</span><strong>[−3.980°, 34.995°]</strong><p>Rounded for display; replay checks the stored exact bounds.</p></div>
+        <p class="small">The enclosure lies inside the ROM interval. This example uses direct certification, without an outer Z3 query.</p>
+        <a href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/examples/expected/rom/case_0001.json">Inspect the saved certificate ↗</a>
+      </aside>
+    </div>
+    <details><summary>What does replay establish?</summary><p>Replay checks matching source fingerprints, recomputes the nonlinear enclosures and verifies coverage of the original region. It checks reproducibility within the same numerical implementation. It does not establish tracking accuracy or independently prove the implementation correct. A record marked unresolved remains unresolved after a successful replay.</p></details>
+  </section>
+
+  <section id="results" class="section">
+    <div class="section-heading"><span class="number">03</span><div><p class="eyebrow">REPRODUCIBILITY</p><h2>From individual records to reported results</h2></div></div>
+    <p class="intro">Inspect every pose–angle outcome, audit the saved evidence, or repeat the certification stages at their original radii.</p>
+    <div class="stats"><div><strong>578</strong><span>validated reversals</span></div><div><strong>560</strong><span>certified robustness</span></div><div><strong>177</strong><span>conditional robustness</span></div><div><strong>176</strong><span>inconclusive</span></div></div>
+    <p>These counts describe 1,491 observable instances from the supplied dataset. The release includes all 560 selected positive certificate records and the per-instance outcomes underlying the aggregate tables and boundary-distance analysis.</p>
+    <div class="code-wrap"><button class="copy" data-copy="summary-command" aria-label="Copy results audit command">Copy</button><pre><code id="summary-command">python scripts/summarize_results.py --output-dir results/summary</code></pre></div>
+    <p class="small">This fast command audits saved records and hashes. It does not repeat proof search.</p>
+    <div class="two-columns"><article class="card"><h3>A documented certification recipe</h3><p>The guide records the 31-, 127- and 511-node budgets, the fixed pilot and the retained interval proofs. The union of successful cases gives 497 baseline certificates plus 63 unique additions.</p><a href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/docs/REPRODUCING_RESULTS.md">Read the full reproduction guide ↗</a></article><article class="card"><h3>Exact inputs and expected outcomes</h3><p>Each outcome includes its pose, joint, selected radius and final classification. Stored positive certificates retain their original checksums. New batch runs compare their outcomes against the frozen stages.</p><a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/reproducibility">Inspect the numerical records ↗</a></article></div>
+  </section>
+
+  <section id="analyses" class="section">
+    <div class="section-heading"><span class="number">04</span><div><p class="eyebrow">ANALYSIS WORKFLOWS</p><h2>Available Analyses</h2></div></div>
+    <div class="two-columns">
+      <article class="card"><h3>Whole-hand violation bounds</h3><p>One shared perturbation moves all 21 landmarks. The selected 15 DOFs are evaluated together to bound simultaneous ROM violations.</p><p>The supplied representative task certifies an upper bound of <strong>three violations at 0.5 mm</strong>. This does not establish attainability or complete anatomical coverage.</p><a href="WORKFLOWS.txt">Whole-hand workflow →</a></article>
+      <article class="card"><h3>Activation and co-movement</h3><p>Compare a neutral pose with an intended-finger target. The two landmark configurations can vary independently within their specified bounds.</p><p>Signed activation and endpoint excursion describe changes in joint angles. They do not measure muscle activity or establish temporal coordination.</p><a href="INPUTS.txt">Paired inputs and settings →</a></article>
+    </div>
+    <div class="resource-list" aria-label="Additional analysis workflows">
+      <a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/analyses/dataset_102"><span>Joint-angle and ROM analysis across the dataset</span><span>Dataset workflow ↗</span></a>
+      <a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/analyses/sampling_comparison"><span>Constrained sampling comparison</span><span>Sampling workflow ↗</span></a>
+      <a href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/validation"><span>Observability, ROM limits and approximation-error checks</span><span>Validation workflows ↗</span></a>
+    </div>
+  </section>
+
+  <section id="data" class="section">
+    <div class="section-heading"><span class="number">05</span><div><p class="eyebrow">NUMERICAL DATA</p><h2>The landmark dataset</h2></div></div>
+    <div class="stats"><div><strong>102</strong><span>hand configurations</span></div><div><strong>21</strong><span>3D landmarks per pose</span></div><div><strong>55 / 47</strong><span>left / right poses</span></div><div><strong>1</strong><span>participant</span></div></div>
+    <p>Each pose is a JSON file with landmark coordinates in millimetres and explicit handedness. Photographs are excluded; the calculations start from numerical landmarks. The dataset supports pose-specific evaluation and does not establish population-wide reliability.</p>
+    <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/data/poses">Browse all poses ↗</a><a class="button" href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/data/README.txt">Dataset format ↗</a></div>
+  </section>
+
+  <section id="formal" class="section">
+    <div class="section-heading"><span class="number">06</span><div><p class="eyebrow">DYNAMIC MODEL</p><h2>Continuous proofs and discrete consistency</h2></div></div>
+    <p>The HOL Light source formalizes the finger-motion equation, verifies its selected analytical solution, and addresses convergence under its formal assumptions. Separate Python/Z3 checks sample that same solution and assess finite-difference consistency.</p>
+    <p>The shared analytical reference makes these checks complementary, not independent experimental validation. Recorded hand-angle sequences are not passed through the dynamic checks in this release.</p>
+    <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/hand-motion-verification/tree/main/formal">HOL Light source and loading guide ↗</a><a class="button" href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/verification/release_validation.json">Verification status ↗</a></div>
+  </section>
+
+  <section id="resources" class="section last">
+    <div class="section-heading"><span class="number">07</span><div><p class="eyebrow">RESOURCES</p><h2>Read, run, inspect</h2></div></div>
+    <div class="resource-list"><a href="https://github.com/elifdeniz-western/hand-motion-verification"><span>Source repository</span><span>GitHub ↗</span></a><a href="FILE_GUIDE.txt"><span>Code organisation</span><span>File guide →</span></a><a href="REPRODUCE.txt"><span>Reproduction settings and expected output</span><span>Replay guide →</span></a><a href="WORKFLOWS.txt"><span>Additional analysis commands</span><span>Workflows →</span></a><a href="https://github.com/elifdeniz-western/hand-motion-verification/issues"><span>Questions and reproducibility issues</span><span>Issue tracker ↗</span></a></div>
+  <p class="citation"><strong>Reference:</strong> Elif Deniz and Mohamed H. Zaki, <em>A Symbolic Reasoning Framework for Hand-Motion Analysis under Bounded Uncertainty</em>. This site distributes code, numerical data and documentation. <a href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/CITATION.cff">Repository citation ↗</a></p>
+  </section>
+</main>
+<footer><p>Hand-Motion Verification · Code, Data and Documentation</p><p>Software and dataset licences remain to be selected. <a href="https://github.com/elifdeniz-western/hand-motion-verification/blob/main/RIGHTS.txt">Reuse status ↗</a></p></footer>
+<div id="copy-status" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>

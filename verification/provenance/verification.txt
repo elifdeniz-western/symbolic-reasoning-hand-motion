@@ -1,0 +1,34 @@
+VERIFICATION SUMMARY
+====================
+
+Date: 2026-11-12
+
+* 107 automated tests passed with Python 3.12, including 14 interface tests.
+* All 22 command help pages completed successfully.
+* All 737 frozen ROM inputs and all 8 extension tasks passed input validation.
+* The 102-pose nominal calculations produced exactly the same 1,530 angle entries
+  as the earlier toolkit, including observability and ROM classifications.
+* Four direct calculations (joint ROM, whole hand, activation and co-movement)
+  produced exactly the same prepared inputs, results and coverage records as the
+  earlier toolkit. The whole-hand calculation retained upper bound 3 in 15 nodes.
+* All 57 unchanged/mathematically reformatted Python modules have identical
+  abstract syntax trees to the earlier toolkit. The nine API functions moved
+  into smaller modules also retain their original abstract syntax trees.
+* The original research sources and previously delivered toolkit were unchanged.
+
+refactor_verification.json records the comparisons and validated task counts.
+unit_tests.txt contains the combined test-suite output.
+readability_transform.json records the initial mechanical statement expansion;
+the subsequent interface changes are checked separately, not claimed AST-equal.
+
+Tests include rational interval arithmetic, affine dependencies, exact geometric
+identities, both handedness conventions, nonlinear enclosures, tree replay,
+tamper detection, malformed inputs, output preservation and source-hash rejection.
+
+portability.json records 14 commands executed from a separate extracted ZIP copy,
+including all three runnable examples and six successful certificate replays.
+
+The full dataset Z3/calibration pipeline and the complete high-budget certification
+batch were not rerun during source organization. No new full-cohort result is
+claimed. Tests and numerical agreement do not constitute a proof of the entire
+software implementation.

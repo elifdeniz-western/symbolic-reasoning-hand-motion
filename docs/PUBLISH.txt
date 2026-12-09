@@ -1,0 +1,29 @@
+PROJECT WEBSITE MAINTENANCE
+===========================
+
+Repository:
+    https://github.com/elifdeniz-western/hand-motion-verification
+Project website:
+    https://elifdeniz-western.github.io/hand-motion-verification/
+
+Hosting source
+--------------
+GitHub Pages publishes the main branch's /docs directory. docs/.nojekyll keeps
+this a static website. index.html, site.css and site.js require no framework or
+build step. The Python code runs locally, not in the browser.
+
+To edit the site, update those files, inspect the page locally, and push a commit
+to main. GitHub Pages deploys the change. Check repository Settings > Pages if
+the source is changed. Keep the repository links and expected commands in sync.
+
+Release maintenance
+-------------------
+Run the representative replay and relevant tests after numerical changes.
+Update verification/release_validation.json with what was actually checked.
+Do not edit old certificate hashes to bypass replay checks. Keep original records
+as historical evidence and regenerate current examples when source files change.
+Use a release tag or commit identifier when citing a reproducible version.
+
+RIGHTS.txt records the current software and data reuse status. Licence selection
+is a separate author decision; this publication does not assign a new licence.
+Manuscript files and participant photographs are not part of this repository.

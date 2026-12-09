@@ -1,0 +1,13 @@
+{
+  "description": "Derived from saved numerical analysis records; no manuscript files included. The 560 positive certificates are copied byte-for-byte. Hashes identify original audit inputs, not files that readers must locate.",
+  "source_record_sha256": {
+    "1_case_results.csv": "45a52937c39ec24da5c39539a4ae42050f2b06ea7c9f67872c687c8187e1e55c",
+    "2_case_results.csv": "a09c88dd4530fbb2b4502134e5a975ce2a7a2f0e400ea3ae5ba5fe15d98fd64d",
+    "3_case_results.csv": "8f097418acc02b99e9f788844c9afd70ebb8af2c5671c54d5742721849c58748",
+    "4_case_results.csv": "5ee54572ac89451520d979e9b0abda87093b27511b08e6ca622f0cf348dfb989",
+    "5_case_results.csv": "6c00a4d67d93ed15f33ee40a92c859e19fb2c56c160cf05eeec146cd6c7f0edf",
+    "6_dataset_evidence.csv": "2f02476822519f8b773d4a96ed4488e3ee1a57998ad1bf61431844e9a47948df",
+    "7_nominal_measurements.csv": "740e5b765613d246a11ad2a5349bd4236a936259fe86b9c6215d03812e4445d5",
+    "8_verification_instances.csv": "650cd92b5cdad5b8bd58faee5c90f18d05018fae1ab83918c354ca9886054489"
+  }
+}

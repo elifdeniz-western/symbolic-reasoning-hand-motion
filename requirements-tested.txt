@@ -1,0 +1,4 @@
+# Tested with Python 3.12. Install with: python -m pip install -r requirements-tested.txt
+numpy==2.5.2
+matplotlib==3.11.1
+z3-solver==5.1.0.0

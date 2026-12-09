@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository and identify the commit or release used."
+type: software
+title: "Hand-Motion Verification"
+authors:
+  - family-names: Deniz
+    given-names: Elif
+    affiliation: "Department of Civil and Environmental Engineering, Western University"
+  - family-names: Zaki
+    given-names: Mohamed H.
+    affiliation: "Department of Civil and Environmental Engineering, Western University"
+repository-code: "https://github.com/elifdeniz-western/hand-motion-verification"
+url: "https://elifdeniz-western.github.io/hand-motion-verification/"
+abstract: "Code and numerical data for hand kinematics, bounded-uncertainty verification, direct nonlinear certification, and formal analysis of a finger-motion model."

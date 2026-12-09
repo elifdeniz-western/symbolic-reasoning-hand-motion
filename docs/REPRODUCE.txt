@@ -1,0 +1,83 @@
+REPRODUCE A DIRECT ROM CERTIFICATE
+=================================
+
+Install Python 3.12 and the versions in requirements-tested.txt. Run from the
+repository root. No original workspace, photographs or private paths are needed.
+
+One command
+-----------
+    python scripts/reproduce.py
+
+The command regenerates a certificate, replays it, and compares the exact result
+with examples/expected/rom/case_0001.json. It exits with an error on a mismatch.
+Use a fresh output directory on subsequent runs:
+
+    python scripts/reproduce.py --output-dir results/reproduction-2
+
+Expected final line:
+    PASS: certificate regenerated, replayed, and matched the saved exact result.
+
+Inputs and settings
+-------------------
+Case: frame_242499__index_mcp__fe
+Input: examples/rom_case.json
+Readable landmarks: examples/representative.json
+Handedness: right
+Landmarks: 21, each with three coordinates in millimetres
+Movement: index MCP flexion-extension
+Nominal angle: approximately 12.991904747245684 degrees
+ROM interval: [-40, 90] degrees
+Per-landmark Euclidean displacement radius: 1 mm
+Selected segment-length tolerance: 1 mm
+Observability threshold: 0.20
+Interval precision: 80 bits
+Maximum subdivision nodes: 31
+Random seed: none; this direct certificate does not sample perturbations
+Z3 settings: not applicable to this direct-certification example
+
+The input also includes exact nominal edge lengths, a checked rational basis,
+the geometric epsilon and frozen affine data. Exact rational strings preserve
+the values used by the computation. The 80-bit command argument selects the
+active arithmetic precision; it supersedes legacy precision metadata in the
+frozen input. The output protocol and result record the active precision.
+
+Expected result
+---------------
+status: CERTIFIED
+nodes_visited: 1
+safe_leaves: 1
+unresolved_leaves: 0
+coverage_check.passed: true
+exact_replay_passed: true
+Nonlinear angle enclosure: approximately [-3.979964263281728, 34.994540547357275]
+degrees. These display values are explanatory; checks use the exact bounds.
+
+This is an example using the constrained nonlinear engine at the recorded
+1-mm radius. Do not substitute its enclosure for a different worked example,
+radius or arithmetic procedure. It does not validate an empirical allowance.
+
+Individual commands
+-------------------
+    python run.py certify-rom --input examples/rom_case.json --bits 80 --max-nodes 31 --output-dir results/rom
+    python run.py replay --input results/rom/case_0001.json
+
+To replay the bundled record directly:
+    python run.py replay --input examples/expected/rom/case_0001.json
+
+Files created
+-------------
+protocol.json     Input/source hashes, precision, budget and strategy.
+case_0001.json    Exact inputs, angle bounds, validity checks and coverage tree.
+summary.json      Case identifier, status and visited-node count.
+
+Replay requires matching source hashes and recomputes the enclosures and tree
+coverage. A source change can legitimately prevent an old record from replaying.
+Use the matching source version; never edit hashes to bypass this check.
+
+Interpretation
+--------------
+The certificate covers every admissible perturbation in its stated region
+under the implemented geometric model. Palm-frame changes are included.
+The implementation uses trusted rational interval/affine arithmetic. Replay
+is not a separate arithmetic implementation or a theorem checked by HOL Light.
+HOL Light covers the separate continuous finger-motion model; see formal/.

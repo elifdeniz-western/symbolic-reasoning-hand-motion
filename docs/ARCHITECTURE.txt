@@ -1,0 +1,79 @@
+IMPLEMENTATION GUIDE
+====================
+
+Shared numerical implementation
+-------------------------------
+handmotion/ is the public Python entry layer. It gives names and units to common
+operations while delegating all calculations to the existing numerical modules.
+examples/*.py show the sequence: load a pose, choose settings, calculate, save,
+and replay. They do not duplicate geometry or certificate acceptance rules.
+
+hand_kinematics/Angle_calculation.py is the source of the angle definitions,
+landmark layout, configured ROM limits, observability guards, numerical Jacobian,
+empirical error model, Z3 constraints and nonlinear witness checks. Names retained
+in the analysis modules make the original computations straightforward to trace.
+
+analyses/neutral_to_target/Neutral_target_activation_final.py combines neutral and
+target calculations. outcome_category summarizes evidence; detailed witness
+records remain separate. The same module contains the discrete dynamic checks
+used by analyses/dynamics/Dynamics_sensitivity.py.
+
+validation/remainder/Certified_interval_arithmetic.py implements outward-rounded
+rational/dyadic intervals, including transcendental enclosures. It does not rely
+on ordinary floating-point interval endpoints for proof acceptance.
+validation/remainder/Certified_remainder_pilot.py contains the exact basis and
+moving-palm covariance/eigenvector bounds, as well as the selected error-bound route.
+
+Direct certification layers
+---------------------------
+certification/interval_engine.py    General angle formulas and branch guards.
+certification/affine.py             Shared dependency symbols and error enclosures.
+certification/constrained.py        Ball/edge contraction, palm bounds, tree search.
+certification/refined.py            Equivalent geometric identities tighten bounds.
+certification/rom_checker.py        Independent traversal of ROM proof trees.
+certification/ball_bounds.py        Euclidean support bound for linear affine terms.
+certification/extensions.py         Shared whole-hand and independent paired regions.
+certification/focused.py            Alternative score-directed split ranking.
+certification/extension_checker.py  Independent traversal of extension proof trees.
+certification/input_builders.py     Pose-to-task preparation and exact conversion.
+certification/input_validation.py   Domain, input and execution checks.
+certification/runners.py            Numerical search followed by coverage checking.
+certification/json_files.py         Read/write JSON without overwriting results.
+certification/records.py            Full records, source hashes and exact replay.
+certification/api.py                Compatibility imports for the preceding API.
+certification/cli.py                Command arguments and small command handlers.
+
+The checkers walk the recorded tree independently of the split heuristic. They
+share the interval kernel and leaf calculations with the search: they are not a
+second arithmetic implementation. Floating-point rankings may select subdivisions;
+acceptance relies on rigorous bounds and complete domain coverage.
+
+The whole-hand analysis combines angles at one common configuration. Independent
+single-angle counterexamples cannot be counted as simultaneous violations.
+The paired analysis uses two separate perturbation regions, but angles within
+each pose share landmark coordinates. Signed activation can cancel; excursion
+adds absolute circular changes. All required angles must remain valid.
+
+Changing code
+-------------
+1. Change definitions centrally rather than copying angle implementations.
+2. Add a regression test for every altered formula or acceptance condition.
+3. Run the complete unittest suite, including tamper and domain-coverage tests.
+4. Regenerate certificates and dependent empirical caches after source changes.
+5. Keep certified, conditional, witness and unresolved outcomes distinct.
+
+Testing finite samples corroborates enclosures but does not establish their
+universal validity. Assertions are part of the checker implementation: never
+disable them. The exact-real formulation is distinct from bitwise NumPy execution.
+
+Runtime/output separation
+-------------------------
+Computational sources are separate from examples, frozen input records and run
+outputs. Certification exports exact inputs, settings, a full proof tree, source
+digests and a replay result. Source digests detect changes; they do not certify the
+implementation itself. There is no fallback which silently accepts old digests.
+
+The small nominal/limit checks and representative certificates are suitable as
+installation checks. Full empirical reassessment and large batch certification
+are separate long-running workflows. A source cleanup alone is not a new full
+experimental run.

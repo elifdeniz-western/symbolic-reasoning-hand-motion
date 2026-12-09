@@ -1,0 +1,59 @@
+MAINTENANCE
+===========
+
+Before changing a calculation
+-----------------------------
+Run the tests and keep the inputs and result you are trying to preserve:
+
+    python -m unittest discover -s tests -p 'Test_*.py'
+
+For a new pose or different uncertainty settings, change data or explicit
+arguments first. Do not change an angle formula, ROM convention or observability
+threshold merely to force a desired outcome. Altered conventions require new
+validation and explicit reporting of their scope.
+
+Where to make a change
+----------------------
+New example/settings: examples/.
+New user-facing operation: a small function in handmotion/.
+Input validation: certification/input_validation.py.
+Task conversion: certification/input_builders.py.
+Saving/replaying: certification/json_files.py and certification/records.py.
+Numerical mathematics: the central modules listed in FILE_GUIDE.txt.
+
+Keep calculations in one place. For example, handmotion/angles.py calls the
+existing angle implementation; it must not introduce a different angle formula.
+Add a test that fails before a bug fix and passes after it. For structural changes,
+compare results with the previous version using identical inputs and settings.
+Retain invalid-input, source-hash, tamper and complete-domain coverage tests.
+
+Certificates and source versions
+-------------------------------
+A saved record belongs to the exact source version that generated it. Even a
+formatting-only change changes a source hash. Use the original matching version
+to replay old records, or regenerate them with the new version. Never replace
+stored hashes or bypass mismatch checks to make replay succeed.
+
+Do not use Python -O/-OO or PYTHONOPTIMIZE; checker assertions must stay enabled.
+CERTIFIED is a nonlinear model claim over the specified region, not a claim about
+tracking accuracy, a population, or all possible joint definitions. A replayed
+UNRESOLVED record remains unresolved. Exact replay and regression tests do not
+constitute a proof of the entire implementation.
+
+Output safety
+-------------
+Use a fresh output directory for each run. JSON saving refuses to overwrite an
+existing file. If a run stops partway, its directory may be incomplete; retain it
+for diagnosis and choose a new directory for a clean rerun. Keep protocol.json,
+full certificate records and summary.json together for batch runs.
+
+Handing over this folder
+-----------------------
+Include requirements files, examples, tests and the full numerical implementation.
+Include the source version used by any saved certificates you share. Do not
+include a local virtual environment or caches. Run the three examples after
+extracting the folder to a new location; absolute paths must not be required.
+
+The verification/ receipts state what was exercised. The small tests/examples do not
+replace full dataset calibration or large-budget batch certification. Those
+workflows are separate and can require substantially more computation.
