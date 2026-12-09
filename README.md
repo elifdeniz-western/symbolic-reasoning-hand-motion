@@ -6,7 +6,7 @@ interval/affine certification, and HOL Light proofs for a finger-motion model.
 **Elif Deniz · Mohamed H. Zaki**  
 Department of Civil and Environmental Engineering, Western University, London, Ontario, Canada
 
-[Project website](https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/) · [Citation](CITATION.cff)
+[Project website](https://elifdeniz-western.github.io/symbolic-reasoning-hand-motion/)
 
 Release: **v0.1.1**. [Download the code](https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/releases/tag/v0.1.1).
 
@@ -142,22 +142,6 @@ docs/            Website and technical instructions
 verification/    Recorded validation results
 ```
 
-## Scope and reuse
-
-The dataset comprises configurations from one participant. Certification
-establishes model-based stability within a specified region, not tracking
-accuracy or population-wide reliability. Conditional Z3 exclusions retain
-their empirical remainder assumptions. A failed certificate is inconclusive.
-
-The Python dynamic checks use analytical trajectories. HOL Light verifies the
-continuous solution separately; neither component establishes agreement with
-recorded human motion.
-
-Software and data licences have not yet been selected. See [RIGHTS.txt](RIGHTS.txt).
-
-
-Related manuscript: *A Symbolic Reasoning Framework for Hand-Motion Analysis
-under Bounded Uncertainty*. No publication status or DOI is asserted here.
 
 ## Solver outputs
 
@@ -166,9 +150,3 @@ versions, settings and search paths can change the reported angle. Use the pinne
 requirements and validate each witness against the original nonlinear model;
 do not expect a unique witness angle. See the [reproducibility notes](docs/REPRODUCING_RESULTS.md#solver-witnesses-and-numerical-reproducibility).
 
-## Citation
-
-Please cite the repository with its commit identifier or release version. GitHub's
-“Cite this repository” action reads [CITATION.cff](CITATION.cff). The related work is
-*A Symbolic Reasoning Framework for Hand-Motion Analysis under Bounded Uncertainty*,
-by Elif Deniz and Mohamed H. Zaki. Manuscript files are not distributed here.
