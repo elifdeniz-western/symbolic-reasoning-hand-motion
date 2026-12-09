@@ -1,7 +1,7 @@
 {
   ".gitattributes": "867a56b0f7592b658dd31854d36b450f877339912395678ca02b0521a23277ec",
   ".gitignore": "cce3ac9461b3b6edd58d2c5c7d8d6772cfb8d67617f3080b23caa842549a1817",
-  "CITATION.cff": "bb77d4bd502ea7f2d070602ecb90826f75558f079149a1df9970fd9d329185b6",
+  "CITATION.cff": "91e28aea5a95c8e54917808578a344678ae72a99066967a52f31870c5c3c3687",
   "README.md": "24b5b239dd7cf4c0a7515ab747f62f542d9d730bbcf5aba1e419e94748de6720",
   "README.txt": "8f3a48257322a7dbe6253cfb80a9b4ad55a3af54e5198fd378fda095a5668b8e",
   "RIGHTS.txt": "11dc3b4e7bfea60b26960202785b39e1d70cd7f60dc542bc3603054c7cf636b5",
@@ -158,7 +158,7 @@
   "docs/WORKFLOWS.md": "412c42a91c9e47793795875b1daa2e513f8b9bd0b0e13ee6ccb46ac35fe9cdd3",
   "docs/WORKFLOWS.txt": "9f5c446324b4c988d6dd1125e686a0ffd289a628f0ad115b869e5bf0913e66a8",
   "docs/assets/landmark-indices.png": "86c9e2866a5ee91d03e5b9e3d6f3f563ccf4f748b9d34ef0c3681779a8f0c218",
-  "docs/index.html": "baed9dd986a2572e729aa0fbe354ab43d12af3e8ce163539f2f1428c671cce21",
+  "docs/index.html": "e20535493d351af249ddb68b0d1a6266ad2ef89b2b1f10b171254a7e0d1c0418",
   "docs/site.css": "67b440f9038ac1511649a945f0c91cca8dccf4b145d706530081b5f4b67eaaf9",
   "docs/site.js": "a81a32c19e2e45daf88d07cd31ea21aab0be1d42f386be447668da5d9fea8e0e",
   "examples/__init__.py": "9f54eb4c9b410bf5b389b6f372bf25f45e8ef345e5cb7a89bc1075b4fe095b1c",
@@ -180,8 +180,8 @@
   "examples/representative.json": "0d6cae227343434dc2f46202c52d0c0547e039010a5bf268de787bb86fdd712d",
   "examples/rom_case.json": "33de62b44658ecda125329de98ffa98199371fa40534bf86a5e0bc89cecd24ea",
   "examples/shared_certificates.py": "64add495bec94a06cbc5c2aeca631a3e7fb8a53fa7dc50530b3e9d6721473da1",
-  "formal/README.md": "a6ee64c795405a7c489cb065fc901258b403a4d6a33c2fc2f771fcadc0bdc511",
-  "formal/README.txt": "36e8eaae336eb6057bef76115b54a6c88d27ee809e03a5a79ad3838fb517c7cf",
+  "formal/README.md": "a2d803f7dfaec88bb4c9a02844ff78cd0daf452a2cc89d95c589c956582a83f8",
+  "formal/README.txt": "1d741318023392db9d60d1979b34cdb997df6bb1cf86a9f6434475d48be8481d",
   "formal/check.ml": "15841a3a77a1b05addc50b3414fb5f039cbe5c4b33e002e74ac02b82cdf46bbb",
   "formal/finger_motion.ml": "29b5300ed8b0d15882de4e3d698861aed97c689592078241319f572b6e7c946d",
   "hand_kinematics/Angle_calculation.py": "8b1314b41c29a24f16c9e0e069fcdf2e5714229e6aeb42cb6ae4868bc2ba9b5c",
@@ -800,6 +800,10 @@
   "validation/rom_limits/__init__.py": "ac11d0c00397829bd2041cd626e9895c101e54883845840401a7c7297817ddb4",
   "verification/clean_environment.txt": "44dd0156f2d73b97b7861a9350b8ec46fe972a4e280e76291fb5ce2a79c9b95b",
   "verification/command_timings.json": "ed13dae20f6d11ae993b8266216b1b78c3ce3696c812a792e74c7e49122f04f1",
+  "verification/hol_light_interactive.log.gz": "3db32715774461ceb664bc64a18e11adeb4d3952211084c797b00da1168ddddb",
+  "verification/hol_light_replay.json": "dec212953c6e50825fdc373bb7e17561d9f63e30cb16d717c5ad680d8b7128e2",
+  "verification/hol_light_replay.log.gz": "65f449f6a183369003a9088358d7dc7f7596c031ea49769571bcc502aa37e479",
+  "verification/hol_light_replay.md": "d8dea268c5fb43c1f5a8ce2b618426239cdd3f489ec38343cd89b9826cbd8647",
   "verification/provenance/portability.json": "f8c2a6b8fff7badf75aebb54ea5c7f2aee50945fc6f1fd867dabbb6b4bfe8480",
   "verification/provenance/readability_transform.json": "4f557a820bd7460570fcb33f8c349c26fb7550b7b1aa1e3cff0a40ebf104cc9a",
   "verification/provenance/refactor_verification.json": "21e35edf519a6d3f56b3dd59b1d61140f56865c21f562c6c7551f20c6dff00bf",
@@ -807,5 +811,5 @@
   "verification/provenance/unit_tests.txt": "1d9f2f4ff81cc54554467d4a04eff6be8f5b8a1e905b77a0852f3c632a53a0bb",
   "verification/provenance/verification.txt": "59b59bea0de3182f7556b2f487e21c622d79ac946c22e17abdf303241d11288f",
   "verification/release_unit_tests.txt": "682943f2a112e879ea51b089a7bf2ee1dae0723a5eead065b77e691db47dce9e",
-  "verification/release_validation.json": "f51741c9d36ae14f392497ef172d0ed73ab1635e2780b458d37a9d0cff3bb09d"
+  "verification/release_validation.json": "9ba9c9c9427c431b4f40e8b5fa868e1763da597fcdefa9bb803e418f0969c8b1"
 }

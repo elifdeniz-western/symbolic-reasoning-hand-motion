@@ -5,10 +5,13 @@
 solution-verification theorem (`VERIF_SOL`), and convergence theorem
 (`CONVERGENCE_SOL`). The proof is separate from Python kinematic certificates.
 
-Release verification status is recorded in [verification record](../verification/release_validation.json).
-An included proof file alone is not evidence of a successful fresh-session load.
+Both main theorem proofs completed using the standard fresh-session command
+below and in a separate native-compiled HOL Light process.
+The [replay record](../verification/hol_light_replay.md) includes the actual
+completion output, environment, timing and source hash. The standard interactive
+loading recipe below uses the same unchanged proof source.
 
-## Environment used for the release loading attempt
+## Verified replay environment
 
 | Component | Version |
 | --- | --- |

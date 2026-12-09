@@ -55,14 +55,14 @@
       "broken_links": 0,
       "desktop_and_500px_layouts_checked": true,
       "rendered_markdown_guides": true
-    }
+    },
+    "formal_replay_verified": true
   },
   "hol_light": {
     "source_included": true,
     "source_sha256": "29b5300ed8b0d15882de4e3d698861aed97c689592078241319f572b6e7c946d",
     "matches_final_supplied_file": true,
-    "full_replay": "NOT_COMPLETED",
-    "reason": "A fresh replay is in progress. No completion marker has yet been obtained; successful proof replay is not claimed.",
+    "full_replay": "PASSED",
     "theorem_or_tactic_changes": false,
     "environment": {
       "hol_light": "3.0.0",
@@ -71,12 +71,20 @@
       "camlp5": "8.03.02",
       "zarith": "1.14"
     },
-    "replay_attempt": "IN_PROGRESS"
+    "replay_attempt": "COMPLETED",
+    "mode": "fresh_interactive_and_native_compiled",
+    "completion_marker": "HAND_MOTION_HOL_CHECK_PASSED",
+    "undischarged_hypotheses": {
+      "VERIF_SOL": 0,
+      "CONVERGENCE_SOL": 0
+    },
+    "record": "verification/hol_light_replay.md",
+    "interactive_replay_passed": true,
+    "native_proof_execution_seconds": 676.702
   },
   "not_performed": [
     "Full dataset SMT and high-budget certification reruns",
-    "Windows execution",
-    "Complete HOL Light proof replay"
+    "Windows execution"
   ],
   "licences": "UNDECIDED_BY_USER",
   "clean_install": {

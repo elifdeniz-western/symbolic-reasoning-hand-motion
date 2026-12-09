@@ -6,9 +6,11 @@ solution-verification theorem (VERIF_SOL), and convergence theorem
 (CONVERGENCE_SOL). The proof is separate from Python kinematic certificates.
 
 Release verification status is recorded in verification/release_validation.json.
-An included proof file alone is not evidence of a successful fresh-session load.
+Both main theorem proofs completed using the standard fresh-session command
+below and in a separate native-compiled HOL Light process.
+See verification/hol_light_replay.md for the completion output and source hash.
 
-Environment used for the release loading attempt
+Verified replay environment
 -----------------------------------------------
 HOL Light: opam package hol_light 3.0.0
 Compiled core: hol_light_module 1.0

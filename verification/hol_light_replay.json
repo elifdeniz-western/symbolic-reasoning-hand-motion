@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "status": "PASSED",
+  "source": "formal/finger_motion.ml",
+  "source_sha256": "29b5300ed8b0d15882de4e3d698861aed97c689592078241319f572b6e7c946d",
+  "source_or_tactic_changes": false,
+  "environment": {
+    "hol_light": "3.0.0",
+    "hol_light_module": "1.0",
+    "ocaml": "5.2.1",
+    "camlp5": "8.03.02",
+    "zarith": "1.14"
+  },
+  "theorems": {
+    "VERIF_SOL": {
+      "constructed": true,
+      "undischarged_hypotheses": 0
+    },
+    "CONVERGENCE_SOL": {
+      "constructed": true,
+      "undischarged_hypotheses": 0
+    }
+  },
+  "interactive_replay": {
+    "status": "PASSED",
+    "exit_code": 0,
+    "completion_marker": "HAND_MOTION_HOL_CHECK_PASSED",
+    "entry_point": "formal/check.ml",
+    "undischarged_hypotheses": {
+      "VERIF_SOL": 0,
+      "CONVERGENCE_SOL": 0
+    },
+    "original_log_sha256": "26f8272f527aa7a482e2d2fa818ead7bce8d1190c7de17feb76e82443ff79dad",
+    "distributed_log_sha256": "52660e249b65493fcc5808471436e8c394b1021497e85d0dd88e35077ae11564",
+    "log": "hol_light_interactive.log.gz",
+    "path_normalization": "Only local repository and opam installation prefixes were replaced with <repository> and <opam-prefix>."
+  },
+  "native_replay": {
+    "mode": "fresh native-compiled HOL Light process",
+    "completion_marker": "HAND_MOTION_NATIVE_HOL_CHECK_PASSED",
+    "exit_code": 0,
+    "undischarged_hypotheses": {
+      "VERIF_SOL": 0,
+      "CONVERGENCE_SOL": 0
+    },
+    "native_build_seconds": 447.087,
+    "proof_execution_seconds": 676.702,
+    "build_method": {
+      "dependency_inliner": "HOL Light inline_load.ml",
+      "compilation_units": 37,
+      "split_at_complete_ocaml_phrases": true,
+      "exact_reconstruction_of_inlined_body_checked": true,
+      "compiler_flags": [
+        "-inline",
+        "0",
+        "-package",
+        "zarith",
+        "-linkpkg"
+      ],
+      "inlined_body_sha256": "f1777864c7dfec3b83d240c224e4da2089759d4dc31fbd3a70642af2d07d28ff"
+    },
+    "uncompressed_log_sha256": "38e3854a6778f0c8b4ffcbc2510d353c42f5775b0df441e8a01c905c824f19af",
+    "log": "hol_light_replay.log.gz",
+    "status": "PASSED"
+  }
+}

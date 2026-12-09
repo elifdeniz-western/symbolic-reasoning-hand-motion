@@ -119,8 +119,9 @@ python run.py replay --input results/whole-hand/case_0001.json</code></pre></div
   <section id="formal" class="section">
     <div class="section-heading"><span class="number">06</span><div><p class="eyebrow">DYNAMIC MODEL</p><h2>Continuous proofs and discrete consistency</h2></div></div>
     <p>The HOL Light file defines the continuous finger-motion equation and its analytical solution. Its theorem checks address satisfaction of the equation and convergence under the stated assumptions. Separate Python/Z3 checks sample that solution and assess finite-difference consistency.</p>
+    <p class="small"><strong>Formal replay completed:</strong> both theorem proofs passed the documented fresh-session check and a native compiled replay, with the supplied proof source unchanged.</p>
     <p>The two workflows connect the continuous model to its sampled representation. <a href="#scope">Read the scope of this connection ↓</a></p>
-    <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/formal/README.md">HOL Light source and loading guide ↗</a><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/verification/release_validation.json">Verification status ↗</a></div>
+    <div class="buttons"><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/formal/README.md">HOL Light source and loading guide ↗</a><a class="button" href="https://github.com/elifdeniz-western/symbolic-reasoning-hand-motion/blob/main/verification/hol_light_replay.md">Verification record ↗</a></div>
   </section>
 
   <section id="glossary" class="section">
